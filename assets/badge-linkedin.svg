@@ -1,6 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 34" width="144" height="34" role="img" aria-label="LinkedIn">
+  <defs>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.9">
+        <animate attributeName="stop-color" values="#3B82F6;#6366F1;#F59E0B;#3B82F6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.65">
+        <animate attributeName="stop-color" values="#6366F1;#38BDF8;#3B82F6;#6366F1" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.9">
+        <animate attributeName="stop-color" values="#2563EB;#F59E0B;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
   <rect x="1" y="1" width="142" height="32" rx="10" fill="#0F172A"/>
-  <rect x="1" y="1" width="142" height="32" rx="10" fill="none" stroke="#0A66C2" stroke-opacity="0.8" stroke-width="1.2"/>
+  <rect x="1" y="1" width="142" height="32" rx="10" fill="none" stroke="url(#borderGrad)" stroke-width="1.6"/>
   <rect x="33" y="9" width="16" height="16" rx="3" fill="#0A66C2"/>
   <text x="41" y="21.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">in</text>
   <text x="58" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">LinkedIn</text>

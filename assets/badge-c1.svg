@@ -1,6 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 34" width="144" height="34" role="img" aria-label="Inglés C1 Cambridge">
+  <defs>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.9">
+        <animate attributeName="stop-color" values="#3B82F6;#6366F1;#F59E0B;#3B82F6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.65">
+        <animate attributeName="stop-color" values="#6366F1;#38BDF8;#3B82F6;#6366F1" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.9">
+        <animate attributeName="stop-color" values="#2563EB;#F59E0B;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
   <rect x="1" y="1" width="142" height="32" rx="10" fill="#0F172A"/>
-  <rect x="1" y="1" width="142" height="32" rx="10" fill="none" stroke="#F59E0B" stroke-opacity="0.7" stroke-width="1.2"/>
+  <rect x="1" y="1" width="142" height="32" rx="10" fill="none" stroke="url(#borderGrad)" stroke-width="1.6"/>
   <g transform="translate(27,9)" fill="none" stroke="#FBBF24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="8" cy="6" r="4.5"/><path d="M5.5 10 4.5 15.5 8 13.5l3.5 2L10.5 10"/>
   </g>
