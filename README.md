@@ -1,33 +1,14 @@
-<!-- Header wave -->
+<!-- Header wave (local animated SVG) -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=190&section=header&text=%C3%81lvaro%20Jim%C3%A9nez%20Mu%C3%B1oz&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20IA%20%26%20Big%20Data%20%C2%B7%20M%C3%A1laga&descAlignY=60&descSize=17&descColor=BFDBFE&animation=fadeIn" alt="Álvaro Jiménez Muñoz" />
+  <img width="100%" src="./assets/header-wave.svg" alt="Álvaro Jiménez Muñoz — Software Developer · IA & Big Data · Málaga" />
 </div>
 
 <!-- Animated typing subtitle -->
-<p align="center">
-  <a href="https://almucero.github.io/CV/">
-    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=3B82F6&center=true&vCenter=true&width=640&height=42&lines=M%C3%A1ster+FP+en+IA+y+Big+Data+%40+CPIFP+Alan+Turing;Full-Stack+%C2%B7+Streaming+Pipelines+%C2%B7+RAG+%26+LLMs;2%C3%97+Formaci%C3%B3n+Dual+en+VIEWNEXT+(M%C3%A1laga);Ingl%C3%A9s+C1+Advanced+(Cambridge)" alt="Resumen animado" />
-  </a>
-</p>
+<p align="center"><a href="https://almucero.github.io/CV/"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=680&height=38&lines=M%C3%A1ster+FP+en+IA+y+Big+Data+%40+CPIFP+Alan+Turing;Full-Stack+%C2%B7+Streaming+Pipelines+%C2%B7+RAG+%26+LLMs;2%C3%97+Formaci%C3%B3n+Dual+en+VIEWNEXT+(M%C3%A1laga);Ingl%C3%A9s+C1+Advanced+(Cambridge)" alt="Resumen animado" /></a></p>
 
-<!-- Quick links badges -->
+<!-- Quick links badges (single clean row, zero whitespace inside <a>) -->
 <p align="center">
-  <a href="https://almucero.github.io/CV/">
-    <img src="https://img.shields.io/badge/CV%20Web-Ver%20en%20vivo-2563EB?style=for-the-badge&logo=githubpages&logoColor=white" alt="CV Web en vivo" />
-  </a>
-  <a href="https://github.com/Almucero/CV">
-    <img src="https://img.shields.io/badge/Repo%20CV-Almucero%2FCV-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio del CV" />
-  </a>
-  <a href="https://www.linkedin.com/in/almucero/">
-    <img src="https://img.shields.io/badge/LinkedIn-almucero-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:alvarokilor@gmail.com">
-    <img src="https://img.shields.io/badge/Email-alvarokilor%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://almucero.github.io/CV/#certificaciones">
-    <img src="https://img.shields.io/badge/Ingl%C3%A9s-Cambridge%20C1-D97706?style=for-the-badge" alt="Cambridge C1" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Almucero&style=for-the-badge&color=1E293B&label=VISITAS" alt="Visitas al perfil" />
+  <a href="https://almucero.github.io/CV/"><img height="22" src="https://img.shields.io/badge/CV_Web-En_vivo-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="CV Web en vivo" /></a>&nbsp;&nbsp;<a href="https://github.com/Almucero/CV"><img height="22" src="https://img.shields.io/badge/Repo-CV-1E293B?style=flat-square&logo=github&logoColor=white" alt="Repositorio del CV" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/almucero/"><img height="22" src="https://img.shields.io/badge/LinkedIn-almucero-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:alvarokilor@gmail.com"><img height="22" src="https://img.shields.io/badge/Email-Contactar-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;<a href="https://almucero.github.io/CV/#certificaciones"><img height="22" src="https://img.shields.io/badge/Ingl%C3%A9s-C1-D97706?style=flat-square" alt="Cambridge C1" /></a>&nbsp;&nbsp;<img height="22" src="https://komarev.com/ghpvc/?username=Almucero&style=flat-square&color=334155&label=VISITAS" alt="Visitas al perfil" />
 </p>
 
 <br/>
@@ -162,7 +143,7 @@ Desarrollador de software multiplataforma residente en **Málaga**, actualmente 
   <a href="mailto:alvarokilor@gmail.com">alvarokilor@gmail.com</a>
 </p>
 
-<!-- Footer wave -->
+<!-- Footer wave (local animated SVG) -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1E3A8A,100:0F172A&height=110&section=footer" alt="" />
+  <img width="100%" src="./assets/footer-wave.svg" alt="" />
 </div>
