@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 140" width="412" height="140" role="img" aria-label="Observatorio INE · Web con RAG">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/><stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <clipPath id="cp"><rect x="1" y="1" width="410" height="138" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#cp)">
+    <rect x="1" y="1" width="410" height="138" fill="url(#bg)"/>
+    <rect x="1" y="1" width="410" height="3" fill="#6366F1"/>
+    <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#A5B4FC" letter-spacing="0.6">RAG · LLM LOCAL</text>
+    <text x="394" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="10" fill="#64748B">2026</text>
+    <text x="18" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Observatorio INE · Web con RAG</text>
+    <text x="18" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#CBD5E1">FastAPI + Open WebUI + LLM local sobre 205.500</text>
+    <text x="18" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#CBD5E1">registros del INE con búsqueda híbrida BM25.</text>
+    <rect x="18" y="106" width="60" height="20" rx="5" fill="#1E293B" stroke="#334155"/><text x="48" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">FastAPI</text>
+    <rect x="84" y="106" width="42" height="20" rx="5" fill="#1E293B" stroke="#334155"/><text x="105" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">RAG</text>
+    <rect x="132" y="106" width="68" height="20" rx="5" fill="#1E293B" stroke="#334155"/><text x="166" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">ChromaDB</text>
+    <rect x="206" y="106" width="48" height="20" rx="5" fill="#1E293B" stroke="#334155"/><text x="230" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">BM25</text>
+    <rect x="260" y="106" width="56" height="20" rx="5" fill="#1E293B" stroke="#334155"/><text x="288" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">Python</text>
+  </g>
+  <rect x="1" y="1" width="410" height="138" rx="12" fill="none" stroke="#1E3A8A" stroke-opacity="0.85" stroke-width="1.3"/>
+</svg>

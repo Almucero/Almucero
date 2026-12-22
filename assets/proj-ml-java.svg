@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 140" width="412" height="140" role="img" aria-label="ML Juicios por Brujería y Tienda de Ordenadores en Java">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/><stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <clipPath id="cp"><rect x="1" y="1" width="410" height="138" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#cp)">
+    <rect x="1" y="1" width="410" height="138" fill="url(#bg)"/>
+    <rect x="1" y="1" width="410" height="3" fill="#F59E0B"/>
+    <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#FCD34D" letter-spacing="0.6">ML · BACKEND JAVA</text>
+    <text x="394" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="10" fill="#64748B">2025–26</text>
+    <text x="18" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">ML Brujería · Tienda Java</text>
+    <text x="18" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#CBD5E1">Clasificación supervisada en Python / Scikit-learn</text>
+    <text x="18" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#CBD5E1">y sistema Java (+5.000 líneas) + SQL Server + Docker.</text>
+    <rect x="18" y="106" width="56" height="20" rx="5" fill="#1E293B" stroke="#334155"/><text x="46" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">Python</text>
+    <rect x="80" y="106" width="84" height="20" rx="5" fill="#1E293B" stroke="#334155"/><text x="122" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">Scikit-learn</text>
+    <rect x="170" y="106" width="44" height="20" rx="5" fill="#1E293B" stroke="#334155"/><text x="192" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">Java</text>
+    <rect x="220" y="106" width="76" height="20" rx="5" fill="#1E293B" stroke="#334155"/><text x="258" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">SQL Server</text>
+    <rect x="302" y="106" width="54" height="20" rx="5" fill="#1E293B" stroke="#334155"/><text x="329" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">Docker</text>
+  </g>
+  <rect x="1" y="1" width="410" height="138" rx="12" fill="none" stroke="#1E3A8A" stroke-opacity="0.85" stroke-width="1.3"/>
+</svg>
