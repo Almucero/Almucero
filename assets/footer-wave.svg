@@ -1,24 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 82" width="848" height="82" role="img" aria-hidden="true">
   <defs>
     <linearGradient id="ftrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0B1120"/>
       <stop offset="50%" stop-color="#1E3A8A"/>
       <stop offset="100%" stop-color="#2563EB"/>
     </linearGradient>
-    <clipPath id="ftrClip">
-      <rect x="0" y="0" width="1200" height="96" rx="12"/>
-    </clipPath>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.75">
+        <animate attributeName="stop-color" values="#3B82F6;#6366F1;#F59E0B;#3B82F6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.75">
+        <animate attributeName="stop-color" values="#2563EB;#F59E0B;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <clipPath id="ftrClip"><rect x="2" y="2" width="844" height="78" rx="14"/></clipPath>
     <style>
       .fw1 { animation: fdrift1 10s ease-in-out infinite alternate; }
       .fw2 { animation: fdrift2 13s ease-in-out infinite alternate; }
-      @keyframes fdrift1 { from { transform: translateX(0px); } to { transform: translateX(-50px); } }
-      @keyframes fdrift2 { from { transform: translateX(-35px); } to { transform: translateX(25px); } }
+      @keyframes fdrift1 { from { transform: translateX(0px); } to { transform: translateX(-36px); } }
+      @keyframes fdrift2 { from { transform: translateX(-28px); } to { transform: translateX(20px); } }
       @media (prefers-reduced-motion: reduce) { .fw1, .fw2 { animation: none; } }
     </style>
   </defs>
   <g clip-path="url(#ftrClip)">
-    <rect x="0" y="0" width="1200" height="96" fill="transparent"/>
-    <path class="fw2" d="M-80,44 C180,8 420,76 680,38 C940,0 1120,68 1340,32 L1340,104 L-80,104 Z" fill="#2563EB" fill-opacity="0.32"/>
-    <path class="fw1" d="M-60,54 C190,22 400,82 650,48 C900,14 1100,72 1320,46 L1320,104 L-60,104 Z" fill="url(#ftrGrad)"/>
+    <rect x="2" y="2" width="844" height="78" fill="#0B1120"/>
+    <path class="fw2" d="M-60,36 C130,8 300,66 490,32 C680,0 790,56 940,28 L940,92 L-60,92 Z" fill="#2563EB" fill-opacity="0.34"/>
+    <path class="fw1" d="M-50,46 C140,20 290,70 470,42 C650,14 780,62 940,40 L940,92 L-50,92 Z" fill="url(#ftrGrad)"/>
   </g>
+  <rect x="2" y="2" width="844" height="78" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
 </svg>

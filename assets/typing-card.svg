@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 58" width="848" height="58" role="img" aria-label="Máster FP en IA y Big Data · Full-Stack · Streaming · RAG &amp; LLMs · VIEWNEXT · Cambridge C1">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.85">
+        <animate attributeName="stop-color" values="#3B82F6;#6366F1;#F59E0B;#3B82F6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.55">
+        <animate attributeName="stop-color" values="#6366F1;#38BDF8;#3B82F6;#6366F1" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.85">
+        <animate attributeName="stop-color" values="#2563EB;#F59E0B;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <clipPath id="cardClip"><rect x="2" y="2" width="844" height="54" rx="14"/></clipPath>
+
+    <!-- Typing clip masks (cycle = 16s, 4s per phrase) -->
+    <clipPath id="c1">
+      <rect x="0" y="0" height="58" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          keyTimes="0;0.08;0.20;0.24;1"
+          values="0;848;848;0;0"/>
+      </rect>
+    </clipPath>
+    <clipPath id="c2">
+      <rect x="0" y="0" height="58" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          keyTimes="0;0.25;0.33;0.45;0.49;1"
+          values="0;0;848;848;0;0"/>
+      </rect>
+    </clipPath>
+    <clipPath id="c3">
+      <rect x="0" y="0" height="58" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          keyTimes="0;0.50;0.58;0.70;0.74;1"
+          values="0;0;848;848;0;0"/>
+      </rect>
+    </clipPath>
+    <clipPath id="c4">
+      <rect x="0" y="0" height="58" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          keyTimes="0;0.75;0.83;0.95;0.99;1"
+          values="0;0;848;848;0;0"/>
+      </rect>
+    </clipPath>
+
+    <style>
+      .prompt { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace; font-size: 14.5px; font-weight: 700; fill: #F59E0B; }
+      .txt { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace; font-size: 14.5px; font-weight: 600; fill: #93C5FD; }
+      .blink { animation: blink 1s steps(1) infinite; }
+      .p1 { opacity: 1; animation: s1 16s linear infinite; }
+      .p2 { opacity: 0; animation: s2 16s linear infinite; }
+      .p3 { opacity: 0; animation: s3 16s linear infinite; }
+      .p4 { opacity: 0; animation: s4 16s linear infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes s1 { 0%, 24.5% { opacity: 1; } 25%, 100% { opacity: 0; } }
+      @keyframes s2 { 0%, 24.5% { opacity: 0; } 25%, 49.5% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes s3 { 0%, 49.5% { opacity: 0; } 50%, 74.5% { opacity: 1; } 75%, 100% { opacity: 0; } }
+      @keyframes s4 { 0%, 74.5% { opacity: 0; } 75%, 99.5% { opacity: 1; } 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .p1 { opacity: 1 !important; animation: none !important; }
+        .p2, .p3, .p4 { display: none; }
+        .blink { animation: none; }
+        clipPath rect { width: 848px !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="844" height="54" fill="url(#bgGrad)"/>
+    <text x="34" y="34" class="prompt">&gt;_</text>
+    <g class="p1" clip-path="url(#c1)">
+      <text x="64" y="34" class="txt">Máster FP en IA y Big Data @ CPIFP Alan Turing</text>
+    </g>
+    <g class="p2" clip-path="url(#c2)">
+      <text x="64" y="34" class="txt">Full-Stack · Streaming Pipelines · RAG &amp; LLMs</text>
+    </g>
+    <g class="p3" clip-path="url(#c3)">
+      <text x="64" y="34" class="txt">2× Formación Dual en VIEWNEXT (Málaga)</text>
+    </g>
+    <g class="p4" clip-path="url(#c4)">
+      <text x="64" y="34" class="txt">Inglés C1 Advanced (Cambridge Assessment)</text>
+    </g>
+    <rect x="810" y="21" width="7" height="16" rx="1.5" fill="#60A5FA" class="blink"/>
+  </g>
+
+  <!-- Unified animated border -->
+  <rect x="2" y="2" width="844" height="54" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
+</svg>
