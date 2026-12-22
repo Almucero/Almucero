@@ -1,39 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 52" width="848" height="52" role="img" aria-label="04 · Stack técnico">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#172554"/>
-      <stop offset="45%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#0B1120"/>
+      <stop offset="0%" stop-color="#1A2431"/>
+      <stop offset="45%" stop-color="#151C24"/>
+      <stop offset="100%" stop-color="#11161D"/>
     </linearGradient>
     <linearGradient id="bar" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#3B82F6"/>
-      <stop offset="100%" stop-color="#F59E0B"/>
+      <stop offset="0%" stop-color="#567699"/>
+      <stop offset="100%" stop-color="#587796"/>
     </linearGradient>
     <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.9"/>
-      <stop offset="40%" stop-color="#6366F1" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.15"/>
+      <stop offset="0%" stop-color="#567699" stop-opacity="0.9"/>
+      <stop offset="40%" stop-color="#5C7394" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#587796" stop-opacity="0.15"/>
     </linearGradient>
     <clipPath id="cp"><rect x="1.5" y="1.5" width="845" height="49" rx="11"/></clipPath>
       <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.85">
-        <animate attributeName="stop-color" values="#3B82F6;#6366F1;#38BDF8;#3B82F6" dur="8s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#30363D" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#30363D;#3D526B;#262D36;#30363D" dur="9s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.55">
-        <animate attributeName="stop-color" values="#6366F1;#0EA5E9;#3B82F6;#6366F1" dur="8s" repeatCount="indefinite"/>
+      <stop offset="50%" stop-color="#3B4F66" stop-opacity="0.8">
+        <animate attributeName="stop-color" values="#3B4F66;#28303A;#47617E;#3B4F66" dur="9s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.85">
-        <animate attributeName="stop-color" values="#2563EB;#38BDF8;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#262D36" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#262D36;#47617E;#30363D;#262D36" dur="9s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
   </defs>
   <g clip-path="url(#cp)">
     <rect x="1.5" y="1.5" width="845" height="49" fill="url(#bg)"/>
-    <rect x="18" y="12" width="34" height="28" rx="7" fill="#2563EB"/>
-    <text x="35" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="13" font-weight="800" fill="#FFFFFF">04</text>
-    <text x="64" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="800" fill="#FFFFFF" letter-spacing="-0.3">Stack técnico</text>
-    <rect x="716" y="15" width="114" height="22" rx="11" fill="#1E3A8A" fill-opacity="0.55" stroke="#3B82F6" stroke-opacity="0.5" stroke-width="1"/>
-    <text x="773" y="29.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#93C5FD" letter-spacing="0.8">TECNOLOGÍAS</text>
+    <rect x="18" y="12" width="34" height="28" rx="7" fill="#23364C"/>
+    <text x="35" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="13" font-weight="800" fill="#E6EDF3">04</text>
+    <text x="64" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="800" fill="#E6EDF3" letter-spacing="-0.3">Stack técnico</text>
+    <rect x="716" y="15" width="114" height="22" rx="11" fill="#1D2A3A" fill-opacity="0.55" stroke="#567699" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="773" y="29.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#88A6C4" letter-spacing="0.8">TECNOLOGÍAS</text>
   </g>
   <rect x="1.5" y="1.5" width="845" height="49" rx="11" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
 </svg>

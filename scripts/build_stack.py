@@ -23,7 +23,7 @@ GAP = 5
 ROWS = [
     {
         "cat": "LENGUAJES",
-        "color": "#3B82F6",
+        "color": "#567699",
         "items": [
             "Java", "Python", "TypeScript", "JavaScript", "Kotlin",
             "SQL", "T-SQL", "C#", "C++", "HTML5", "CSS3", "SCSS", "XML",
@@ -31,7 +31,7 @@ ROWS = [
     },
     {
         "cat": "FRONTEND Y MÓVIL",
-        "color": "#6366F1",
+        "color": "#5C7394",
         "items": [
             "Angular", "React", "Vite", "Oracle JET", "Three.js", "Plotly",
             "Android (Kotlin)", "Jetpack Compose", "Streamlit", "Figma",
@@ -39,7 +39,7 @@ ROWS = [
     },
     {
         "cat": "BACKEND Y APIs",
-        "color": "#10B981",
+        "color": "#467367",
         "items": [
             "Spring Boot", "FastAPI", "Node.js", "Express",
             "Oracle SOA / OSB", "REST / SOAP", "OpenAPI", "JPA / JDBC", "Strapi", "Bruno",
@@ -47,7 +47,7 @@ ROWS = [
     },
     {
         "cat": "IA, ML Y BIG DATA",
-        "color": "#F59E0B",
+        "color": "#587796",
         "items": [
             "Scikit-learn", "TensorFlow", "Keras", "Pandas", "PySpark",
             "Hadoop", "Kafka", "RAG / ChromaDB", "FuzzyCLIPS", "Power BI",
@@ -55,7 +55,7 @@ ROWS = [
     },
     {
         "cat": "BASES DE DATOS",
-        "color": "#38BDF8",
+        "color": "#6387AB",
         "items": [
             "PostgreSQL", "Supabase", "NeonDB", "MySQL", "SQL Server",
             "MongoDB", "Cassandra", "ChromaDB", "SQLite / Room", "Prisma",
@@ -63,7 +63,7 @@ ROWS = [
     },
     {
         "cat": "CLOUD Y DEVOPS",
-        "color": "#94A3B8",
+        "color": "#7E8B99",
         "items": [
             "Docker", "Compose", "AWS", "Azure", "Google Cloud",
             "Vercel", "Netlify", "Git / GitHub", "Linux", "Jira / Scrum", "UML",
@@ -121,8 +121,8 @@ def main():
 
         # Left category card (x=20..148, animated innerBorder)
         svg_elements.append(
-            f'    <rect x="20" y="{ry}" width="128" height="24" rx="6" fill="{col}" fill-opacity="0.14" stroke="url(#innerBorder)" stroke-width="1.35"/>'
-            f'<text x="84" y="{ry+15.5}" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, \'JetBrains Mono\', Menlo, monospace" font-size="9.6" font-weight="700" fill="{col}" letter-spacing="0.4">{cat}</text>'
+            f'    <rect x="20" y="{ry}" width="128" height="24" rx="6" fill="#1F2D3D" fill-opacity="0.45" stroke="url(#innerBorder)" stroke-width="1.35"/>'
+            f'<text x="84" y="{ry+15.5}" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, \'JetBrains Mono\', Menlo, monospace" font-size="9.6" font-weight="700" fill="#92ADC8" letter-spacing="0.4">{cat}</text>'
         )
 
         cx = START_X
@@ -130,8 +130,8 @@ def main():
             tx = cx + pw / 2.0
             esc_it = it.replace("&", "&amp;")
             svg_elements.append(
-                f'    <rect x="{cx}" y="{ry}" width="{pw}" height="24" rx="6" fill="#0B1120" fill-opacity="0.78" stroke="url(#innerBorder)" stroke-width="1.3"/>'
-                f'<text x="{tx:.1f}" y="{ry+15.5}" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Helvetica, Arial, sans-serif" font-size="10.4" font-weight="600" fill="#E2E8F0">{esc_it}</text>'
+                f'    <rect x="{cx}" y="{ry}" width="{pw}" height="24" rx="6" fill="#11161D" fill-opacity="0.78" stroke="url(#innerBorder)" stroke-width="1.3"/>'
+                f'<text x="{tx:.1f}" y="{ry+15.5}" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Helvetica, Arial, sans-serif" font-size="10.4" font-weight="600" fill="#C2CBD4">{esc_it}</text>'
             )
             cx += pw + GAP
 
@@ -141,38 +141,38 @@ def main():
 
         if idx < len(div_ys):
             svg_elements.append(
-                f'    <line x1="20" y1="{div_ys[idx]}" x2="828" y2="{div_ys[idx]}" stroke="#1E293B" stroke-width="0.8"/>'
+                f'    <line x1="20" y1="{div_ys[idx]}" x2="828" y2="{div_ys[idx]}" stroke="#1C2430" stroke-width="0.8"/>'
             )
 
     body_str = "\n".join(svg_elements)
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 256" width="848" height="256" role="img" aria-label="Stack técnico completo de Álvaro Jiménez Muñoz">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="60%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#172554"/>
+      <stop offset="0%" stop-color="#11161D"/>
+      <stop offset="60%" stop-color="#151C24"/>
+      <stop offset="100%" stop-color="#1A2431"/>
     </linearGradient>
     <clipPath id="cp"><rect x="1.5" y="1.5" width="845" height="253" rx="14"/></clipPath>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.85">
-        <animate attributeName="stop-color" values="#3B82F6;#6366F1;#38BDF8;#3B82F6" dur="8s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#30363D" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#30363D;#3D526B;#262D36;#30363D" dur="9s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.55">
-        <animate attributeName="stop-color" values="#6366F1;#0EA5E9;#3B82F6;#6366F1" dur="8s" repeatCount="indefinite"/>
+      <stop offset="50%" stop-color="#3B4F66" stop-opacity="0.8">
+        <animate attributeName="stop-color" values="#3B4F66;#28303A;#47617E;#3B4F66" dur="9s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.85">
-        <animate attributeName="stop-color" values="#2563EB;#38BDF8;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#262D36" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#262D36;#47617E;#30363D;#262D36" dur="9s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
     <linearGradient id="innerBorder" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.95">
-        <animate attributeName="stop-color" values="#3B82F6;#6366F1;#38BDF8;#3B82F6" dur="8s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#2A313B" stop-opacity="0.9">
+        <animate attributeName="stop-color" values="#2A313B;#394C63;#232A33;#2A313B" dur="9s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.72">
-        <animate attributeName="stop-color" values="#6366F1;#0EA5E9;#3B82F6;#6366F1" dur="8s" repeatCount="indefinite"/>
+      <stop offset="50%" stop-color="#35475C" stop-opacity="0.72">
+        <animate attributeName="stop-color" values="#35475C;#252C35;#415872;#35475C" dur="9s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.95">
-        <animate attributeName="stop-color" values="#2563EB;#38BDF8;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#232A33" stop-opacity="0.9">
+        <animate attributeName="stop-color" values="#232A33;#415872;#2A313B;#232A33" dur="9s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
   </defs>
