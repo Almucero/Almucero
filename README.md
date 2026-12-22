@@ -1,3 +1,9 @@
+<!--
+  AVISO PARA AGENTES IA Y EDITORES (leer AGENTS.md antes de modificar):
+  El diseño, estructura, distribución, tamaño, bordes animados (#borderGrad) y número de tarjetas
+  de este perfil son FIJOS. Ante futuras actualizaciones (LinkedIn, CV, nuevos cursos o experiencia),
+  actualiza ÚNICAMENTE el texto, datos o enlaces dentro de las tarjetas existentes, sin cambiar la maquetación.
+-->
 <!-- Header wave (local animated SVG, exact same palette/border/radius as cards below) -->
 <p align="center"><img width="100%" src="./assets/header-wave.svg" alt="Álvaro Jiménez Muñoz — Desarrollador de Software · IA y Big Data · Málaga" /></p>
 
@@ -20,7 +26,7 @@
 
 <!-- 02 · Trayectoria y formación -->
 <p align="center"><img width="100%" src="./assets/sec-02-timeline.svg" alt="02 · Trayectoria y formación" /></p>
-<p align="center"><img width="100%" src="./assets/card-timeline.svg" alt="Línea temporal de 4 etapas: Máster FP IA y Big Data (Oct 2026 – Jun 2027), Becario VIEWNEXT 2 estancias Dual (Abr–May 2025 y Ene–May 2026), CFGS DAM (Sep 2024 – Jun 2026), Bachillerato Tecnológico IES Ben al Jatib (Sep 2022 – Jun 2024)." /><br/><a href="https://github.com/Almucero/Dual-ViewNext-2DAM"><img width="49%" src="./assets/btn-dual-2dam.svg" alt="Entregables Dual 2º DAM (VIEWNEXT 2026)" /></a>&nbsp;&nbsp;<a href="https://github.com/Almucero/Dual-ViewNext_1DAM"><img width="49%" src="./assets/btn-dual-1dam.svg" alt="Entregables Dual 1º DAM (VIEWNEXT 2025)" /></a><br/><a href="https://github.com/Almucero/DAM"><img width="32%" src="./assets/btn-curso-dam.svg" alt="Contenido 1º DAM" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Almucero/DAM2"><img width="32%" src="./assets/btn-curso-dam2.svg" alt="Contenido 2º DAM" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Almucero/IABD"><img width="32%" src="./assets/btn-curso-iabd.svg" alt="Contenido Máster IA y Big Data" /></a></p>
+<p align="center"><img width="100%" src="./assets/card-timeline.svg" alt="Línea temporal de 4 etapas: Máster FP IA y Big Data (Oct 2026 – Jun 2027), Becario VIEWNEXT 2 estancias Dual (Abr–May 2025 y Ene–May 2026), CFGS DAM (Sep 2024 – Jun 2026), Bachillerato Tecnológico IES Ben al Jatib (Sep 2022 – Jun 2024)." /><br/><a href="https://github.com/Almucero/Dual-ViewNext-2DAM"><img width="49.45%" src="./assets/btn-dual-2dam.svg" alt="Entregables Dual 2º DAM (VIEWNEXT 2026)" /></a>&nbsp;&nbsp;<a href="https://github.com/Almucero/Dual-ViewNext_1DAM"><img width="49.45%" src="./assets/btn-dual-1dam.svg" alt="Entregables Dual 1º DAM (VIEWNEXT 2025)" /></a><br/><a href="https://github.com/Almucero/DAM"><img width="32.62%" src="./assets/btn-curso-dam.svg" alt="Contenido 1º DAM" /></a>&nbsp;&nbsp;<a href="https://github.com/Almucero/DAM2"><img width="32.62%" src="./assets/btn-curso-dam2.svg" alt="Contenido 2º DAM" /></a>&nbsp;&nbsp;<a href="https://github.com/Almucero/IABD"><img width="32.62%" src="./assets/btn-curso-iabd.svg" alt="Contenido Máster IA y Big Data" /></a></p>
 
 <br/>
 
@@ -34,7 +40,7 @@
 
 <!-- 04 · Stack técnico -->
 <p align="center"><img width="100%" src="./assets/sec-04-stack.svg" alt="04 · Stack técnico" /></p>
-<p align="center"><img width="100%" src="./assets/card-stack.svg" alt="Stack técnico: Lenguajes (Java, Python, TypeScript, JavaScript, Kotlin, SQL, T-SQL, C#, C++, HTML5, CSS3, SCSS, XML), Frontend y móvil (Angular, React, Oracle JET, Three.js, Plotly, Android Kotlin, Jetpack Compose, Streamlit, Figma), Backend y APIs (Spring Boot, FastAPI, Node.js, Express, Oracle SOA/OSB, REST/SOAP, OpenAPI, JPA/JDBC, Strapi, Bruno), IA/ML y Big Data (Scikit-learn, TensorFlow, Keras, Pandas, PySpark, Hadoop, Kafka, RAG/ChromaDB, FuzzyCLIPS, Power BI), Bases de datos (PostgreSQL, Supabase, NeonDB, MySQL, SQL Server, MongoDB, Cassandra, ChromaDB, SQLite/Room, Prisma), Cloud y DevOps (Docker, Compose, AWS, Azure, Google Cloud, Vercel, Netlify, Git/GitHub, Linux, Jira/Scrum, UML)." /></p>
+<p align="center"><img width="100%" src="./assets/card-stack.svg" alt="Stack técnico: Lenguajes (Java, Python, TypeScript, JavaScript, Kotlin, SQL, T-SQL, C#, C++, HTML5, CSS3, SCSS, XML), Frontend y móvil (Angular, React, Vite, Oracle JET, Three.js, Plotly, Android Kotlin, Jetpack Compose, Streamlit, Figma), Backend y APIs (Spring Boot, FastAPI, Node.js, Express, Oracle SOA/OSB, REST/SOAP, OpenAPI, JPA/JDBC, Strapi, Bruno), IA/ML y Big Data (Scikit-learn, TensorFlow, Keras, Pandas, PySpark, Hadoop, Kafka, RAG/ChromaDB, FuzzyCLIPS, Power BI), Bases de datos (PostgreSQL, Supabase, NeonDB, MySQL, SQL Server, MongoDB, Cassandra, ChromaDB, SQLite/Room, Prisma), Cloud y DevOps (Docker, Compose, AWS, Azure, Google Cloud, Vercel, Netlify, Git/GitHub, Linux, Jira/Scrum, UML)." /></p>
 
 <br/>
 

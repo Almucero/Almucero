@@ -22,30 +22,41 @@
         <animate attributeName="stop-color" values="#2563EB;#F59E0B;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
+    <linearGradient id="innerBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#3B82F6;#6366F1;#F59E0B;#3B82F6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.72">
+        <animate attributeName="stop-color" values="#6366F1;#38BDF8;#3B82F6;#6366F1" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#2563EB;#F59E0B;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
   </defs>
   <g clip-path="url(#cp)">
     <rect x="1.5" y="1.5" width="845" height="185" fill="url(#bg)"/>
 
     <!-- Tile 1: Cambridge C1 (amber highlight) -->
-    <rect x="20" y="18" width="398" height="58" rx="10" fill="#F59E0B" fill-opacity="0.09" stroke="#F59E0B" stroke-opacity="0.5"/>
+    <rect x="20" y="18" width="398" height="58" rx="10" fill="#F59E0B" fill-opacity="0.09" stroke="url(#innerBorder)" stroke-width="1.6"/>
     <text x="36" y="42" class="ct">Certificate in Advanced English (C1)</text>
     <text x="36" y="60" class="ci">Cambridge Assessment English · ID: C7489188</text>
     <text x="402" y="42" text-anchor="end" class="yr" fill="#FCD34D">2024</text>
 
     <!-- Tile 2: VIEWNEXT 2026 -->
-    <rect x="430" y="18" width="398" height="58" rx="10" fill="#1E293B" fill-opacity="0.6" stroke="#3B82F6" stroke-opacity="0.45"/>
+    <rect x="430" y="18" width="398" height="58" rx="10" fill="#0B1120" fill-opacity="0.72" stroke="url(#innerBorder)" stroke-width="1.6"/>
     <text x="446" y="42" class="ct">OpenAPI e Introducción a servicios web</text>
     <text x="446" y="60" class="ci">VIEWNEXT · Formación Dual 2º DAM</text>
     <text x="812" y="42" text-anchor="end" class="yr" fill="#93C5FD">2026</text>
 
     <!-- Tile 3: OpenWebinars 2025 -->
-    <rect x="20" y="88" width="398" height="58" rx="10" fill="#1E293B" fill-opacity="0.6" stroke="#3B82F6" stroke-opacity="0.4"/>
+    <rect x="20" y="88" width="398" height="58" rx="10" fill="#0B1120" fill-opacity="0.72" stroke="url(#innerBorder)" stroke-width="1.6"/>
     <text x="36" y="112" class="ct">MongoDB, Cassandra y JS Fundamentals</text>
     <text x="36" y="130" class="ci">OpenWebinars · NoSQL y desarrollo web</text>
     <text x="402" y="112" text-anchor="end" class="yr" fill="#93C5FD">2025</text>
 
     <!-- Tile 4: VIEWNEXT 2025 -->
-    <rect x="430" y="88" width="398" height="58" rx="10" fill="#1E293B" fill-opacity="0.6" stroke="#3B82F6" stroke-opacity="0.4"/>
+    <rect x="430" y="88" width="398" height="58" rx="10" fill="#0B1120" fill-opacity="0.72" stroke="url(#innerBorder)" stroke-width="1.6"/>
     <text x="446" y="112" class="ct">IA Generativa, Prompting, JS y Seguridad</text>
     <text x="446" y="130" class="ci">VIEWNEXT · MOD-074, PRL y Gestión Ambiental</text>
     <text x="812" y="112" text-anchor="end" class="yr" fill="#93C5FD">2025</text>
