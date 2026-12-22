@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generates assets/activity-top.svg and assets/activity-streak.svg for Almucero/Almucero
+Generates assets/activity-grid.svg for Almucero/Almucero
 using live GitHub REST API + public contribution calendar data (no PAT required).
 """
 import datetime as dt
@@ -290,8 +290,8 @@ BORDER_GRAD = """    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y
     </linearGradient>"""
 
 
-def build_activity_top_svg(stats: dict) -> str:
-    # Stacked language progress bar (width 366 at x=456, y=54)
+def build_activity_grid_svg(stats: dict, streak: dict) -> str:
+    # Stacked language progress bar (width 366 at x=456, y=52)
     bar_x = 456.0
     bar_w = 366.0
     bar_rects = []
@@ -323,7 +323,18 @@ def build_activity_top_svg(stats: dict) -> str:
     bar_svg = "\n".join(bar_rects)
     langs_svg = "\n".join(lang_items)
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 215" width="848" height="215" role="img" aria-label="Estadísticas de GitHub y lenguajes más usados">
+    first_str = f"{fmt_date_es(streak['first_contribution'], True)} – Presente"
+    cur_range = (
+        fmt_range_es(streak["current_start"], streak["current_end"], force_year=False)
+        if streak["current_len"] > 0
+        else "Sin racha activa"
+    )
+    long_range = fmt_range_es(
+        streak["longest_start"], streak["longest_end"], force_year=True
+    )
+
+    # Exact grid geometry (horizontal gap = 432.0 - 416.0 = 16.0; vertical gap = 216.5 - 200.5 = 16.0)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 383" width="848" height="383" role="img" aria-label="Estadísticas de GitHub, lenguajes más usados, contribuciones totales y racha">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B1120"/>
@@ -338,18 +349,22 @@ def build_activity_top_svg(stats: dict) -> str:
 {BORDER_GRAD}
     <clipPath id="cpL"><rect x="1.5" y="1.5" width="414.5" height="199" rx="14"/></clipPath>
     <clipPath id="cpR"><rect x="432" y="1.5" width="414.5" height="199" rx="14"/></clipPath>
+    <clipPath id="cpB"><rect x="1.5" y="216.5" width="845" height="165" rx="14"/></clipPath>
     <clipPath id="barClip"><rect x="456" y="52" width="366" height="8" rx="4"/></clipPath>
     <style>
       .hd {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #93C5FD; }}
-      .sub {{ font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 9.8px; font-weight: 700; fill: #93C5FD; letter-spacing: 0.5px; }}
       .lbl {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.6px; font-weight: 600; fill: #CBD5E1; }}
       .val {{ font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 13px; font-weight: 700; fill: #F8FAFC; }}
       .lang {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11.4px; font-weight: 600; fill: #E2E8F0; }}
       .lpct {{ font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 10.6px; font-weight: 500; fill: #94A3B8; }}
+      .num {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 27px; font-weight: 800; fill: #F8FAFC; }}
+      .slbl {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #CBD5E1; }}
+      .slbl-hi {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #93C5FD; }}
+      .dt {{ font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 10.8px; fill: #94A3B8; }}
     </style>
   </defs>
 
-  <!-- Left Card: Estadísticas de GitHub (general / histórico) -->
+  <!-- Top-Left Card: Estadísticas de GitHub -->
   <g clip-path="url(#cpL)">
     <rect x="1.5" y="1.5" width="414.5" height="199" fill="url(#bg)"/>
     <text x="26" y="34" class="hd">Estadísticas de GitHub</text>
@@ -361,7 +376,7 @@ def build_activity_top_svg(stats: dict) -> str:
     <text x="50" y="65" class="lbl">Estrellas totales:</text>
     <text x="252" y="65" text-anchor="end" class="val">{fmt_int_es(stats['stars'])}</text>
 
-    <!-- Row 2: Commits totales (general, todos los años) -->
+    <!-- Row 2: Commits totales -->
     <g transform="translate(26,80)" fill="none" stroke="#3B82F6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="7.5" cy="7.5" r="6"/><polyline points="7.5,4 7.5,7.5 10,9.2"/>
     </g>
@@ -383,7 +398,7 @@ def build_activity_top_svg(stats: dict) -> str:
     <text x="50" y="146" class="lbl">Issues totales:</text>
     <text x="252" y="146" text-anchor="end" class="val">{fmt_int_es(stats['issues'])}</text>
 
-    <!-- Row 5: Repositorios públicos (general) -->
+    <!-- Row 5: Repositorios públicos -->
     <g transform="translate(26,161)" fill="none" stroke="#3B82F6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <path d="M2.5 2.5h10v10h-10z" rx="2"/><line x1="5.5" y1="2.5" x2="5.5" y2="12.5"/>
     </g>
@@ -399,7 +414,7 @@ def build_activity_top_svg(stats: dict) -> str:
   </g>
   <rect x="1.5" y="1.5" width="414.5" height="199" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
 
-  <!-- Right Card: Lenguajes más usados -->
+  <!-- Top-Right Card: Lenguajes más usados -->
   <g clip-path="url(#cpR)">
     <rect x="432" y="1.5" width="414.5" height="199" fill="url(#bg)"/>
     <text x="456" y="34" class="hd">Lenguajes más usados</text>
@@ -409,64 +424,35 @@ def build_activity_top_svg(stats: dict) -> str:
 {langs_svg}
   </g>
   <rect x="432" y="1.5" width="414.5" height="199" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
-</svg>
-"""
 
+  <!-- Bottom Card: Contribuciones y rachas (vertical gap = 216.5 - 200.5 = 16.0px, exact match to horizontal 16.0px) -->
+  <g clip-path="url(#cpB)">
+    <rect x="1.5" y="216.5" width="845" height="165" fill="url(#bg)"/>
+    <g transform="translate(0,215)">
+      <!-- Column dividers -->
+      <line x1="283" y1="28" x2="283" y2="140" stroke="#1E293B" stroke-width="1.4"/>
+      <line x1="565" y1="28" x2="565" y2="140" stroke="#1E293B" stroke-width="1.4"/>
 
-def build_activity_streak_svg(streak: dict) -> str:
-    first_str = f"{fmt_date_es(streak['first_contribution'], True)} – Presente"
-    cur_range = (
-        fmt_range_es(streak["current_start"], streak["current_end"], force_year=False)
-        if streak["current_len"] > 0
-        else "Sin racha activa"
-    )
-    long_range = fmt_range_es(
-        streak["longest_start"], streak["longest_end"], force_year=True
-    )
+      <!-- Column 1: Contribuciones totales -->
+      <text x="142" y="72" text-anchor="middle" class="num">{fmt_int_es(streak['total_contributions'])}</text>
+      <text x="142" y="104" text-anchor="middle" class="slbl">Contribuciones totales</text>
+      <text x="142" y="128" text-anchor="middle" class="dt">{first_str}</text>
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 168" width="848" height="168" role="img" aria-label="Racha y contribuciones totales en GitHub">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="60%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#172554"/>
-    </linearGradient>
-{BORDER_GRAD}
-    <clipPath id="cp"><rect x="1.5" y="1.5" width="845" height="165" rx="14"/></clipPath>
-    <style>
-      .num {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 27px; font-weight: 800; fill: #F8FAFC; }}
-      .lbl {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #CBD5E1; }}
-      .lbl-hi {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #93C5FD; }}
-      .dt {{ font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 10.8px; fill: #94A3B8; }}
-    </style>
-  </defs>
+      <!-- Column 2: Racha actual -->
+      <circle cx="424" cy="64" r="34" fill="none" stroke="#3B82F6" stroke-width="4.8"/>
+      <circle cx="424" cy="29" r="9" fill="#0F172A"/>
+      <path d="M424 19c1.5 3.2 4.8 5.1 4.8 8.7a4.8 4.8 0 0 1-9.6 0c0-2.2 1.2-4.1 2.4-5.4.1 1.4.9 2.3 1.9 2.6-.4-1.9.1-4.1.5-5.9z" fill="#F59E0B"/>
+      <text x="424" y="73" text-anchor="middle" class="num">{fmt_int_es(streak['current_len'])}</text>
+      <text x="424" y="121" text-anchor="middle" class="slbl-hi">Racha actual</text>
+      <text x="424" y="143" text-anchor="middle" class="dt">{cur_range}</text>
 
-  <g clip-path="url(#cp)">
-    <rect x="1.5" y="1.5" width="845" height="165" fill="url(#bg)"/>
-
-    <!-- Column dividers -->
-    <line x1="283" y1="28" x2="283" y2="140" stroke="#1E293B" stroke-width="1.4"/>
-    <line x1="565" y1="28" x2="565" y2="140" stroke="#1E293B" stroke-width="1.4"/>
-
-    <!-- Column 1: Contribuciones totales -->
-    <text x="142" y="72" text-anchor="middle" class="num">{fmt_int_es(streak['total_contributions'])}</text>
-    <text x="142" y="104" text-anchor="middle" class="lbl">Contribuciones totales</text>
-    <text x="142" y="128" text-anchor="middle" class="dt">{first_str}</text>
-
-    <!-- Column 2: Racha actual -->
-    <circle cx="424" cy="64" r="34" fill="none" stroke="#3B82F6" stroke-width="4.8"/>
-    <circle cx="424" cy="29" r="9" fill="#0F172A"/>
-    <path d="M424 19c1.5 3.2 4.8 5.1 4.8 8.7a4.8 4.8 0 0 1-9.6 0c0-2.2 1.2-4.1 2.4-5.4.1 1.4.9 2.3 1.9 2.6-.4-1.9.1-4.1.5-5.9z" fill="#F59E0B"/>
-    <text x="424" y="73" text-anchor="middle" class="num">{fmt_int_es(streak['current_len'])}</text>
-    <text x="424" y="121" text-anchor="middle" class="lbl-hi">Racha actual</text>
-    <text x="424" y="143" text-anchor="middle" class="dt">{cur_range}</text>
-
-    <!-- Column 3: Racha más larga -->
-    <text x="706" y="72" text-anchor="middle" class="num">{fmt_int_es(streak['longest_len'])}</text>
-    <text x="706" y="104" text-anchor="middle" class="lbl">Racha más larga</text>
-    <text x="706" y="128" text-anchor="middle" class="dt">{long_range}</text>
+      <!-- Column 3: Racha más larga -->
+      <text x="706" y="72" text-anchor="middle" class="num">{fmt_int_es(streak['longest_len'])}</text>
+      <text x="706" y="104" text-anchor="middle" class="slbl">Racha más larga</text>
+      <text x="706" y="128" text-anchor="middle" class="dt">{long_range}</text>
+    </g>
   </g>
-  <rect x="1.5" y="1.5" width="845" height="165" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
+  <rect x="1.5" y="216.5" width="845" height="165" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
 </svg>
 """
 
@@ -476,18 +462,14 @@ def main():
     stats = fetch_rest_stats_and_langs(token)
     streak = fetch_contributions_and_streaks(stats["created_at"])
 
-    top_svg = build_activity_top_svg(stats)
-    streak_svg = build_activity_streak_svg(streak)
-
-    ET.fromstring(top_svg)
-    ET.fromstring(streak_svg)
+    grid_svg = build_activity_grid_svg(stats, streak)
+    ET.fromstring(grid_svg)
 
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
-    (ASSETS_DIR / "activity-top.svg").write_text(top_svg, encoding="utf-8", newline="\n")
-    (ASSETS_DIR / "activity-streak.svg").write_text(streak_svg, encoding="utf-8", newline="\n")
+    (ASSETS_DIR / "activity-grid.svg").write_text(grid_svg, encoding="utf-8", newline="\n")
 
     print(
-        f"Updated activity SVGs: stars={stats['stars']}, commits={stats['commits']}, "
+        f"Updated activity-grid.svg: stars={stats['stars']}, commits={stats['commits']}, "
         f"prs={stats['prs']}, issues={stats['issues']}, repos={stats['public_repos']}, "
         f"total_contribs={streak['total_contributions']}, current_streak={streak['current_len']}, "
         f"longest_streak={streak['longest_len']}"

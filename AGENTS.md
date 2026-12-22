@@ -19,7 +19,7 @@ Cuando cambie la información profesional o académica en el futuro (nuevas expe
      - `03 · Proyectos destacados` (`sec-03-projects.svg` + cuadrícula 2×2 de exactamente **4 proyectos destacados** `proj-*.svg` con sus botones inferiores acoplados `btn-*.svg`)
      - `04 · Stack técnico` (`sec-04-stack.svg` + `card-stack.svg` con 6 filas exactas)
      - `05 · Certificaciones clave` (`sec-05-certs.svg` + `card-certs.svg` con 4 tarjetas independientes en cuadrícula 2×2, sin recuadro contenedor exterior ni texto CTA inferior)
-     - `06 · Actividad en GitHub` (`sec-06-activity.svg` + `activity-top.svg` + `activity-streak.svg`)
+     - `06 · Actividad en GitHub` (`sec-06-activity.svg` + `activity-grid.svg`)
   2. **La cantidad, proporción y ancho de las tarjetas:** todas las secciones ocupan exactamente el **100 % del ancho del contenedor** (`848px` de referencia), alineadas de extremo a extremo.
   3. **El sistema visual y bordes animados:**
      - Degradado de fondo oscuro azulado (`#0B1120` → `#0F172A` → `#172554`).

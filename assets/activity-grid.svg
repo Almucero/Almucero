@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 215" width="848" height="215" role="img" aria-label="Estadísticas de GitHub y lenguajes más usados">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 383" width="848" height="383" role="img" aria-label="Estadísticas de GitHub, lenguajes más usados, contribuciones totales y racha">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B1120"/>
@@ -23,18 +23,22 @@
     </linearGradient>
     <clipPath id="cpL"><rect x="1.5" y="1.5" width="414.5" height="199" rx="14"/></clipPath>
     <clipPath id="cpR"><rect x="432" y="1.5" width="414.5" height="199" rx="14"/></clipPath>
+    <clipPath id="cpB"><rect x="1.5" y="216.5" width="845" height="165" rx="14"/></clipPath>
     <clipPath id="barClip"><rect x="456" y="52" width="366" height="8" rx="4"/></clipPath>
     <style>
       .hd { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #93C5FD; }
-      .sub { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 9.8px; font-weight: 700; fill: #93C5FD; letter-spacing: 0.5px; }
       .lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.6px; font-weight: 600; fill: #CBD5E1; }
       .val { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 13px; font-weight: 700; fill: #F8FAFC; }
       .lang { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11.4px; font-weight: 600; fill: #E2E8F0; }
       .lpct { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 10.6px; font-weight: 500; fill: #94A3B8; }
+      .num { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 27px; font-weight: 800; fill: #F8FAFC; }
+      .slbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #CBD5E1; }
+      .slbl-hi { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #93C5FD; }
+      .dt { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 10.8px; fill: #94A3B8; }
     </style>
   </defs>
 
-  <!-- Left Card: Estadísticas de GitHub (general / histórico) -->
+  <!-- Top-Left Card: Estadísticas de GitHub -->
   <g clip-path="url(#cpL)">
     <rect x="1.5" y="1.5" width="414.5" height="199" fill="url(#bg)"/>
     <text x="26" y="34" class="hd">Estadísticas de GitHub</text>
@@ -46,12 +50,12 @@
     <text x="50" y="65" class="lbl">Estrellas totales:</text>
     <text x="252" y="65" text-anchor="end" class="val">5</text>
 
-    <!-- Row 2: Commits totales (general, todos los años) -->
+    <!-- Row 2: Commits totales -->
     <g transform="translate(26,80)" fill="none" stroke="#3B82F6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="7.5" cy="7.5" r="6"/><polyline points="7.5,4 7.5,7.5 10,9.2"/>
     </g>
     <text x="50" y="92" class="lbl">Commits totales:</text>
-    <text x="252" y="92" text-anchor="end" class="val">786</text>
+    <text x="252" y="92" text-anchor="end" class="val">789</text>
 
     <!-- Row 3: PRs totales -->
     <g transform="translate(26,107)" fill="none" stroke="#3B82F6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -68,7 +72,7 @@
     <text x="50" y="146" class="lbl">Issues totales:</text>
     <text x="252" y="146" text-anchor="end" class="val">0</text>
 
-    <!-- Row 5: Repositorios públicos (general) -->
+    <!-- Row 5: Repositorios públicos -->
     <g transform="translate(26,161)" fill="none" stroke="#3B82F6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <path d="M2.5 2.5h10v10h-10z" rx="2"/><line x1="5.5" y1="2.5" x2="5.5" y2="12.5"/>
     </g>
@@ -84,32 +88,61 @@
   </g>
   <rect x="1.5" y="1.5" width="414.5" height="199" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
 
-  <!-- Right Card: Lenguajes más usados -->
+  <!-- Top-Right Card: Lenguajes más usados -->
   <g clip-path="url(#cpR)">
     <rect x="432" y="1.5" width="414.5" height="199" fill="url(#bg)"/>
     <text x="456" y="34" class="hd">Lenguajes más usados</text>
     <g clip-path="url(#barClip)">
-      <rect x="456.00" y="52" width="156.27" height="8" fill="#E34C26"/>
-      <rect x="612.27" y="52" width="117.10" height="8" fill="#DA5B0B"/>
-      <rect x="729.37" y="52" width="22.90" height="8" fill="#7355DD"/>
-      <rect x="752.27" y="52" width="21.19" height="8" fill="#3178C6"/>
-      <rect x="773.46" y="52" width="19.61" height="8" fill="#B07219"/>
-      <rect x="793.07" y="52" width="17.20" height="8" fill="#A97BFF"/>
-      <rect x="810.27" y="52" width="4.25" height="8" fill="#3572A5"/>
-      <rect x="814.52" y="52" width="3.17" height="8" fill="#663399"/>
-      <rect x="817.68" y="52" width="2.74" height="8" fill="#E38C00"/>
+      <rect x="456.00" y="52" width="156.22" height="8" fill="#E34C26"/>
+      <rect x="612.22" y="52" width="117.06" height="8" fill="#DA5B0B"/>
+      <rect x="729.29" y="52" width="22.90" height="8" fill="#7355DD"/>
+      <rect x="752.18" y="52" width="21.18" height="8" fill="#3178C6"/>
+      <rect x="773.36" y="52" width="19.61" height="8" fill="#B07219"/>
+      <rect x="792.97" y="52" width="17.19" height="8" fill="#A97BFF"/>
+      <rect x="810.16" y="52" width="4.36" height="8" fill="#3572A5"/>
+      <rect x="814.52" y="52" width="3.16" height="8" fill="#663399"/>
+      <rect x="817.69" y="52" width="2.74" height="8" fill="#E38C00"/>
       <rect x="820.43" y="52" width="1.57" height="8" fill="#F1E05A"/>
     </g>
-    <circle cx="461" cy="78" r="4.2" fill="#E34C26"/><text x="472" y="82" class="lang">HTML <tspan class="lpct">42.34%</tspan></text>
-    <circle cx="461" cy="101" r="4.2" fill="#DA5B0B"/><text x="472" y="105" class="lang">Jupyter Notebook <tspan class="lpct">31.73%</tspan></text>
-    <circle cx="461" cy="124" r="4.2" fill="#7355DD"/><text x="472" y="128" class="lang">C# <tspan class="lpct">6.21%</tspan></text>
+    <circle cx="461" cy="78" r="4.2" fill="#E34C26"/><text x="472" y="82" class="lang">HTML <tspan class="lpct">42.33%</tspan></text>
+    <circle cx="461" cy="101" r="4.2" fill="#DA5B0B"/><text x="472" y="105" class="lang">Jupyter Notebook <tspan class="lpct">31.72%</tspan></text>
+    <circle cx="461" cy="124" r="4.2" fill="#7355DD"/><text x="472" y="128" class="lang">C# <tspan class="lpct">6.20%</tspan></text>
     <circle cx="461" cy="147" r="4.2" fill="#3178C6"/><text x="472" y="151" class="lang">TypeScript <tspan class="lpct">5.74%</tspan></text>
     <circle cx="461" cy="170" r="4.2" fill="#B07219"/><text x="472" y="174" class="lang">Java <tspan class="lpct">5.31%</tspan></text>
     <circle cx="657" cy="78" r="4.2" fill="#A97BFF"/><text x="668" y="82" class="lang">Kotlin <tspan class="lpct">4.66%</tspan></text>
-    <circle cx="657" cy="101" r="4.2" fill="#3572A5"/><text x="668" y="105" class="lang">Python <tspan class="lpct">1.15%</tspan></text>
+    <circle cx="657" cy="101" r="4.2" fill="#3572A5"/><text x="668" y="105" class="lang">Python <tspan class="lpct">1.18%</tspan></text>
     <circle cx="657" cy="124" r="4.2" fill="#663399"/><text x="668" y="128" class="lang">CSS <tspan class="lpct">0.86%</tspan></text>
     <circle cx="657" cy="147" r="4.2" fill="#E38C00"/><text x="668" y="151" class="lang">TSQL <tspan class="lpct">0.74%</tspan></text>
     <circle cx="657" cy="170" r="4.2" fill="#F1E05A"/><text x="668" y="174" class="lang">JavaScript <tspan class="lpct">0.43%</tspan></text>
   </g>
   <rect x="432" y="1.5" width="414.5" height="199" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
+
+  <!-- Bottom Card: Contribuciones y rachas (vertical gap = 216.5 - 200.5 = 16.0px, exact match to horizontal 16.0px) -->
+  <g clip-path="url(#cpB)">
+    <rect x="1.5" y="216.5" width="845" height="165" fill="url(#bg)"/>
+    <g transform="translate(0,215)">
+      <!-- Column dividers -->
+      <line x1="283" y1="28" x2="283" y2="140" stroke="#1E293B" stroke-width="1.4"/>
+      <line x1="565" y1="28" x2="565" y2="140" stroke="#1E293B" stroke-width="1.4"/>
+
+      <!-- Column 1: Contribuciones totales -->
+      <text x="142" y="72" text-anchor="middle" class="num">1.240</text>
+      <text x="142" y="104" text-anchor="middle" class="slbl">Contribuciones totales</text>
+      <text x="142" y="128" text-anchor="middle" class="dt">29 may 2021 – Presente</text>
+
+      <!-- Column 2: Racha actual -->
+      <circle cx="424" cy="64" r="34" fill="none" stroke="#3B82F6" stroke-width="4.8"/>
+      <circle cx="424" cy="29" r="9" fill="#0F172A"/>
+      <path d="M424 19c1.5 3.2 4.8 5.1 4.8 8.7a4.8 4.8 0 0 1-9.6 0c0-2.2 1.2-4.1 2.4-5.4.1 1.4.9 2.3 1.9 2.6-.4-1.9.1-4.1.5-5.9z" fill="#F59E0B"/>
+      <text x="424" y="73" text-anchor="middle" class="num">2</text>
+      <text x="424" y="121" text-anchor="middle" class="slbl-hi">Racha actual</text>
+      <text x="424" y="143" text-anchor="middle" class="dt">21 dic – 22 dic</text>
+
+      <!-- Column 3: Racha más larga -->
+      <text x="706" y="72" text-anchor="middle" class="num">20</text>
+      <text x="706" y="104" text-anchor="middle" class="slbl">Racha más larga</text>
+      <text x="706" y="128" text-anchor="middle" class="dt">17 nov 2025 – 6 dic 2025</text>
+    </g>
+  </g>
+  <rect x="1.5" y="216.5" width="845" height="165" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
 </svg>
