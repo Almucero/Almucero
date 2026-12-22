@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 158" width="848" height="158" role="img" aria-label="Álvaro Jiménez Muñoz — Software Developer · IA &amp; Big Data · Málaga">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 158" width="848" height="158" role="img" aria-label="Álvaro Jiménez Muñoz — Desarrollador de Software · IA y Big Data · Málaga">
   <defs>
-    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="50%" stop-color="#1E3A8A"/>
-      <stop offset="100%" stop-color="#2563EB"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#172554"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.85">
@@ -16,52 +16,61 @@
         <animate attributeName="stop-color" values="#2563EB;#F59E0B;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
-    <linearGradient id="waveShade" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
-      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.2"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.22"/>
-    </linearGradient>
+    <radialGradient id="glowR" cx="88%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx="12%" cy="85%" r="42%">
+      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0"/>
+    </radialGradient>
     <clipPath id="cardClip">
       <rect x="2" y="2" width="844" height="154" rx="14"/>
     </clipPath>
     <style>
       .name {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-        font-size: 36px;
+        font-size: 38px;
         font-weight: 800;
-        fill: #FFFFFF;
+        fill: #F8FAFC;
         letter-spacing: -0.7px;
       }
       .sub {
         font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace;
         font-size: 13.5px;
         font-weight: 500;
-        fill: #BFDBFE;
-        letter-spacing: 0.35px;
+        fill: #93C5FD;
+        letter-spacing: 0.3px;
       }
-      .wave1 { animation: drift1 9s ease-in-out infinite alternate; }
-      .wave2 { animation: drift2 12s ease-in-out infinite alternate; }
-      @keyframes drift1 { from { transform: translateX(0px); } to { transform: translateX(-44px); } }
-      @keyframes drift2 { from { transform: translateX(-30px); } to { transform: translateX(18px); } }
+      .wave1 { animation: drift1 10s ease-in-out infinite alternate; }
+      .wave2 { animation: drift2 13s ease-in-out infinite alternate; }
+      @keyframes drift1 { from { transform: translateX(0px); } to { transform: translateX(-42px); } }
+      @keyframes drift2 { from { transform: translateX(-28px); } to { transform: translateX(18px); } }
       @media (prefers-reduced-motion: reduce) { .wave1, .wave2 { animation: none; } }
     </style>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <rect x="2" y="2" width="844" height="154" fill="url(#hdrGrad)"/>
-    <circle cx="130" cy="22" r="140" fill="#60A5FA" fill-opacity="0.14"/>
-    <circle cx="740" cy="30" r="150" fill="#6366F1" fill-opacity="0.18"/>
-    <g fill="#FFFFFF" fill-opacity="0.07">
-      <circle cx="42" cy="32" r="1.4"/><circle cx="78" cy="32" r="1.4"/><circle cx="114" cy="32" r="1.4"/>
-      <circle cx="42" cy="64" r="1.4"/><circle cx="78" cy="64" r="1.4"/><circle cx="114" cy="64" r="1.4"/>
-      <circle cx="734" cy="32" r="1.4"/><circle cx="770" cy="32" r="1.4"/><circle cx="806" cy="32" r="1.4"/>
-      <circle cx="734" cy="64" r="1.4"/><circle cx="770" cy="64" r="1.4"/><circle cx="806" cy="64" r="1.4"/>
+    <rect x="2" y="2" width="844" height="154" fill="url(#bgGrad)"/>
+    <rect x="2" y="2" width="844" height="154" fill="url(#glowR)"/>
+    <rect x="2" y="2" width="844" height="154" fill="url(#glowL)"/>
+
+    <!-- Subtle corner dot accents -->
+    <g fill="#60A5FA" fill-opacity="0.14">
+      <circle cx="38" cy="30" r="1.4"/><circle cx="68" cy="30" r="1.4"/><circle cx="98" cy="30" r="1.4"/>
+      <circle cx="38" cy="56" r="1.4"/><circle cx="68" cy="56" r="1.4"/><circle cx="98" cy="56" r="1.4"/>
+      <circle cx="750" cy="30" r="1.4"/><circle cx="780" cy="30" r="1.4"/><circle cx="810" cy="30" r="1.4"/>
+      <circle cx="750" cy="56" r="1.4"/><circle cx="780" cy="56" r="1.4"/><circle cx="810" cy="56" r="1.4"/>
     </g>
-    <path class="wave2" d="M-60,116 C110,90 260,144 430,116 C600,88 760,140 940,112 L940,170 L-60,170 Z" fill="url(#waveShade)"/>
-    <path class="wave1" d="M-50,128 C130,104 280,152 460,124 C640,98 780,144 940,122 L940,170 L-50,170 Z" fill="#FFFFFF" fill-opacity="0.09"/>
-    <rect x="380" y="96" width="88" height="2.6" rx="1.3" fill="#F59E0B" fill-opacity="0.95"/>
-    <text x="424" y="64" text-anchor="middle" class="name">Álvaro Jiménez Muñoz</text>
-    <text x="424" y="86" text-anchor="middle" class="sub">Software Developer · IA &amp; Big Data · Málaga</text>
+
+    <!-- Subtle dark-blue waves tucked gently along the bottom -->
+    <path class="wave2" d="M-60,126 C110,104 260,148 430,126 C600,104 760,144 940,122 L940,170 L-60,170 Z" fill="#1E3A8A" fill-opacity="0.32"/>
+    <path class="wave1" d="M-50,136 C130,118 280,152 460,134 C640,114 780,148 940,132 L940,170 L-50,170 Z" fill="#2563EB" fill-opacity="0.22"/>
+
+    <!-- Vertically centered title stack (center y = 79) -->
+    <text x="424" y="71" text-anchor="middle" class="name">Álvaro Jiménez Muñoz</text>
+    <text x="424" y="96" text-anchor="middle" class="sub">Desarrollador de Software · IA y Big Data · Málaga</text>
+    <rect x="380" y="108" width="88" height="2.6" rx="1.3" fill="#F59E0B" fill-opacity="0.9"/>
   </g>
 
   <!-- Unified animated border -->

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 58" width="848" height="58" role="img" aria-label="Máster FP en IA y Big Data · Full-Stack · Streaming · RAG &amp; LLMs · VIEWNEXT · Cambridge C1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 58" width="848" height="58" role="img" aria-label="Máster FP en IA y Big Data · Full-Stack · Pipelines en streaming · RAG y LLMs · VIEWNEXT · Cambridge C1">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B1120"/>
@@ -18,33 +18,24 @@
     </linearGradient>
     <clipPath id="cardClip"><rect x="2" y="2" width="844" height="54" rx="14"/></clipPath>
 
-    <!-- Typing clip masks (cycle = 16s, 4s per phrase) -->
     <clipPath id="c1">
       <rect x="0" y="0" height="58" width="0">
-        <animate attributeName="width" dur="16s" repeatCount="indefinite"
-          keyTimes="0;0.08;0.20;0.24;1"
-          values="0;848;848;0;0"/>
+        <animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.08;0.20;0.24;1" values="0;848;848;0;0"/>
       </rect>
     </clipPath>
     <clipPath id="c2">
       <rect x="0" y="0" height="58" width="0">
-        <animate attributeName="width" dur="16s" repeatCount="indefinite"
-          keyTimes="0;0.25;0.33;0.45;0.49;1"
-          values="0;0;848;848;0;0"/>
+        <animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.25;0.33;0.45;0.49;1" values="0;0;848;848;0;0"/>
       </rect>
     </clipPath>
     <clipPath id="c3">
       <rect x="0" y="0" height="58" width="0">
-        <animate attributeName="width" dur="16s" repeatCount="indefinite"
-          keyTimes="0;0.50;0.58;0.70;0.74;1"
-          values="0;0;848;848;0;0"/>
+        <animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.50;0.58;0.70;0.74;1" values="0;0;848;848;0;0"/>
       </rect>
     </clipPath>
     <clipPath id="c4">
       <rect x="0" y="0" height="58" width="0">
-        <animate attributeName="width" dur="16s" repeatCount="indefinite"
-          keyTimes="0;0.75;0.83;0.95;0.99;1"
-          values="0;0;848;848;0;0"/>
+        <animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.75;0.83;0.95;0.99;1" values="0;0;848;848;0;0"/>
       </rect>
     </clipPath>
 
@@ -74,10 +65,10 @@
     <rect x="2" y="2" width="844" height="54" fill="url(#bgGrad)"/>
     <text x="34" y="34" class="prompt">&gt;_</text>
     <g class="p1" clip-path="url(#c1)">
-      <text x="64" y="34" class="txt">Máster FP en IA y Big Data @ CPIFP Alan Turing</text>
+      <text x="64" y="34" class="txt">Máster FP en IA y Big Data · CPIFP Alan Turing</text>
     </g>
     <g class="p2" clip-path="url(#c2)">
-      <text x="64" y="34" class="txt">Full-Stack · Streaming Pipelines · RAG &amp; LLMs</text>
+      <text x="64" y="34" class="txt">Full-Stack · Pipelines en streaming · RAG y LLMs</text>
     </g>
     <g class="p3" clip-path="url(#c3)">
       <text x="64" y="34" class="txt">2× Formación Dual en VIEWNEXT (Málaga)</text>
@@ -88,6 +79,5 @@
     <rect x="810" y="21" width="7" height="16" rx="1.5" fill="#60A5FA" class="blink"/>
   </g>
 
-  <!-- Unified animated border -->
   <rect x="2" y="2" width="844" height="54" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
 </svg>

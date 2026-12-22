@@ -1,15 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 82" width="848" height="82" role="img" aria-hidden="true">
   <defs>
-    <linearGradient id="ftrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="50%" stop-color="#1E3A8A"/>
-      <stop offset="100%" stop-color="#2563EB"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#172554"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.75">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.85">
         <animate attributeName="stop-color" values="#3B82F6;#6366F1;#F59E0B;#3B82F6" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.75">
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.55">
+        <animate attributeName="stop-color" values="#6366F1;#38BDF8;#3B82F6;#6366F1" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.85">
         <animate attributeName="stop-color" values="#2563EB;#F59E0B;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
@@ -23,9 +26,9 @@
     </style>
   </defs>
   <g clip-path="url(#ftrClip)">
-    <rect x="2" y="2" width="844" height="78" fill="#0B1120"/>
-    <path class="fw2" d="M-60,36 C130,8 300,66 490,32 C680,0 790,56 940,28 L940,92 L-60,92 Z" fill="#2563EB" fill-opacity="0.34"/>
-    <path class="fw1" d="M-50,46 C140,20 290,70 470,42 C650,14 780,62 940,40 L940,92 L-50,92 Z" fill="url(#ftrGrad)"/>
+    <rect x="2" y="2" width="844" height="78" fill="url(#bgGrad)"/>
+    <path class="fw2" d="M-60,36 C130,10 300,66 490,34 C680,4 790,56 940,30 L940,92 L-60,92 Z" fill="#1E3A8A" fill-opacity="0.42"/>
+    <path class="fw1" d="M-50,48 C140,24 290,70 470,44 C650,18 780,62 940,42 L940,92 L-50,92 Z" fill="#2563EB" fill-opacity="0.28"/>
   </g>
-  <rect x="2" y="2" width="844" height="78" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <rect x="2" y="2" width="844" height="78" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
 </svg>
