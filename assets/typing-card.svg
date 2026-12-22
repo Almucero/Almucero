@@ -3,17 +3,17 @@
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#11161D"/>
       <stop offset="55%" stop-color="#151C24"/>
-      <stop offset="100%" stop-color="#1A2431"/>
+      <stop offset="100%" stop-color="#1A2533"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#30363D" stop-opacity="0.95">
-        <animate attributeName="stop-color" values="#30363D;#3D526B;#262D36;#30363D" dur="9s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#4175B5" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#4175B5;#6372C7;#4F8ED1;#4175B5" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="50%" stop-color="#3B4F66" stop-opacity="0.8">
-        <animate attributeName="stop-color" values="#3B4F66;#28303A;#47617E;#3B4F66" dur="9s" repeatCount="indefinite"/>
+      <stop offset="50%" stop-color="#568FD1" stop-opacity="0.82">
+        <animate attributeName="stop-color" values="#568FD1;#3E6DA8;#6372C7;#568FD1" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#262D36" stop-opacity="0.95">
-        <animate attributeName="stop-color" values="#262D36;#47617E;#30363D;#262D36" dur="9s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#3B689E" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#3B689E;#4F8ED1;#6372C7;#3B689E" dur="8s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
     <clipPath id="cardClip"><rect x="2" y="2" width="844" height="54" rx="14"/></clipPath>
@@ -40,8 +40,8 @@
     </clipPath>
 
     <style>
-      .prompt { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace; font-size: 14.5px; font-weight: 700; fill: #587796; }
-      .txt { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace; font-size: 14.5px; font-weight: 600; fill: #88A6C4; }
+      .prompt { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace; font-size: 14.5px; font-weight: 700; fill: #DA9B40; }
+      .txt { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace; font-size: 14.5px; font-weight: 600; fill: #85B3E3; }
       .blink { animation: blink 1s steps(1) infinite; }
       .p1 { opacity: 1; animation: s1 16s linear infinite; }
       .p2 { opacity: 0; animation: s2 16s linear infinite; }
@@ -76,7 +76,7 @@
     <g class="p4" clip-path="url(#c4)">
       <text x="64" y="34" class="txt">Inglés C1 Advanced (Cambridge Assessment)</text>
     </g>
-    <rect x="810" y="21" width="7" height="16" rx="1.5" fill="#6A8CAF" class="blink"/>
+    <rect x="810" y="21" width="7" height="16" rx="1.5" fill="#5F9AD9" class="blink"/>
   </g>
 
   <rect x="2" y="2" width="844" height="54" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>

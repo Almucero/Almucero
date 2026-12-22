@@ -3,17 +3,17 @@
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#11161D"/>
       <stop offset="60%" stop-color="#151C24"/>
-      <stop offset="100%" stop-color="#1A2431"/>
+      <stop offset="100%" stop-color="#1A2533"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#30363D" stop-opacity="0.95">
-        <animate attributeName="stop-color" values="#30363D;#3D526B;#262D36;#30363D" dur="9s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#4175B5" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#4175B5;#6372C7;#4F8ED1;#4175B5" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="50%" stop-color="#3B4F66" stop-opacity="0.8">
-        <animate attributeName="stop-color" values="#3B4F66;#28303A;#47617E;#3B4F66" dur="9s" repeatCount="indefinite"/>
+      <stop offset="50%" stop-color="#568FD1" stop-opacity="0.82">
+        <animate attributeName="stop-color" values="#568FD1;#3E6DA8;#6372C7;#568FD1" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#262D36" stop-opacity="0.95">
-        <animate attributeName="stop-color" values="#262D36;#47617E;#30363D;#262D36" dur="9s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#3B689E" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#3B689E;#4F8ED1;#6372C7;#3B689E" dur="8s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
     <clipPath id="cp1"><rect x="1.5" y="1.5" width="414.5" height="64" rx="12"/></clipPath>
@@ -22,7 +22,7 @@
     <clipPath id="cp4"><rect x="432" y="81.5" width="414.5" height="64" rx="12"/></clipPath>
     <style>
       .ct { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13.2px; font-weight: 700; fill: #E6EDF3; }
-      .ci { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11.5px; fill: #7E8B99; }
+      .ci { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11.5px; fill: #8896A6; }
       .yr { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 10.8px; font-weight: 700; }
     </style>
   </defs>
@@ -30,10 +30,10 @@
   <!-- Card 1: Cambridge C1 -->
   <g clip-path="url(#cp1)">
     <rect x="1.5" y="1.5" width="414.5" height="64" fill="url(#bg)"/>
-    <rect x="1.5" y="1.5" width="414.5" height="64" fill="#587796" fill-opacity="0.08"/>
+    <rect x="1.5" y="1.5" width="414.5" height="64" fill="#DA9B40" fill-opacity="0.08"/>
     <text x="20" y="29" class="ct">Certificate in Advanced English (C1)</text>
     <text x="20" y="48" class="ci">Cambridge Assessment English · ID: C7489188</text>
-    <text x="398" y="29" text-anchor="end" class="yr" fill="#94B0CC">2024</text>
+    <text x="398" y="29" text-anchor="end" class="yr" fill="#E6BE73">2024</text>
   </g>
   <rect x="1.5" y="1.5" width="414.5" height="64" rx="12" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
 
@@ -42,7 +42,7 @@
     <rect x="432" y="1.5" width="414.5" height="64" fill="url(#bg)"/>
     <text x="450" y="29" class="ct">OpenAPI e Introducción a servicios web</text>
     <text x="450" y="48" class="ci">VIEWNEXT · Formación Dual 2º DAM</text>
-    <text x="828" y="29" text-anchor="end" class="yr" fill="#88A6C4">2026</text>
+    <text x="828" y="29" text-anchor="end" class="yr" fill="#85B3E3">2026</text>
   </g>
   <rect x="432" y="1.5" width="414.5" height="64" rx="12" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
 
@@ -51,7 +51,7 @@
     <rect x="1.5" y="81.5" width="414.5" height="64" fill="url(#bg)"/>
     <text x="20" y="109" class="ct">MongoDB, Cassandra y JS Fundamentals</text>
     <text x="20" y="128" class="ci">OpenWebinars · NoSQL y desarrollo web</text>
-    <text x="398" y="109" text-anchor="end" class="yr" fill="#88A6C4">2025</text>
+    <text x="398" y="109" text-anchor="end" class="yr" fill="#85B3E3">2025</text>
   </g>
   <rect x="1.5" y="81.5" width="414.5" height="64" rx="12" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
 
@@ -60,7 +60,7 @@
     <rect x="432" y="81.5" width="414.5" height="64" fill="url(#bg)"/>
     <text x="450" y="109" class="ct">IA Generativa, Prompting, JS y Seguridad</text>
     <text x="450" y="128" class="ci">VIEWNEXT · MOD-074, PRL y Gestión Ambiental</text>
-    <text x="828" y="109" text-anchor="end" class="yr" fill="#88A6C4">2025</text>
+    <text x="828" y="109" text-anchor="end" class="yr" fill="#85B3E3">2025</text>
   </g>
   <rect x="432" y="81.5" width="414.5" height="64" rx="12" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
 </svg>

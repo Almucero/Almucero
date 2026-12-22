@@ -3,37 +3,37 @@
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#11161D"/>
       <stop offset="60%" stop-color="#151C24"/>
-      <stop offset="100%" stop-color="#1A2431"/>
+      <stop offset="100%" stop-color="#1A2533"/>
     </linearGradient>
     <clipPath id="cp"><rect x="1.5" y="1.5" width="845" height="187" rx="14"/></clipPath>
     <style>
-      .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13.3px; fill: #AEB8C4; }
+      .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13.3px; fill: #B6C2CF; }
       .hi { fill: #E6EDF3; font-weight: 700; }
-      .bl { fill: #88A6C4; font-weight: 600; }
-      .am { fill: #94B0CC; font-weight: 700; }
-      .lbl { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 11px; font-weight: 700; fill: #88A6C4; letter-spacing: 0.4px; }
-      .val { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.5px; fill: #AEB8C4; }
+      .bl { fill: #85B3E3; font-weight: 600; }
+      .am { fill: #E6BE73; font-weight: 700; }
+      .lbl { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 11px; font-weight: 700; fill: #85B3E3; letter-spacing: 0.4px; }
+      .val { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.5px; fill: #B6C2CF; }
     </style>
       <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#30363D" stop-opacity="0.95">
-        <animate attributeName="stop-color" values="#30363D;#3D526B;#262D36;#30363D" dur="9s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#4175B5" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#4175B5;#6372C7;#4F8ED1;#4175B5" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="50%" stop-color="#3B4F66" stop-opacity="0.8">
-        <animate attributeName="stop-color" values="#3B4F66;#28303A;#47617E;#3B4F66" dur="9s" repeatCount="indefinite"/>
+      <stop offset="50%" stop-color="#568FD1" stop-opacity="0.82">
+        <animate attributeName="stop-color" values="#568FD1;#3E6DA8;#6372C7;#568FD1" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#262D36" stop-opacity="0.95">
-        <animate attributeName="stop-color" values="#262D36;#47617E;#30363D;#262D36" dur="9s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#3B689E" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#3B689E;#4F8ED1;#6372C7;#3B689E" dur="8s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
     <linearGradient id="innerBorder" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2A313B" stop-opacity="0.9">
-        <animate attributeName="stop-color" values="#2A313B;#394C63;#232A33;#2A313B" dur="9s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#39669E" stop-opacity="0.9">
+        <animate attributeName="stop-color" values="#39669E;#5866B8;#4680BF;#39669E" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="50%" stop-color="#35475C" stop-opacity="0.72">
-        <animate attributeName="stop-color" values="#35475C;#252C35;#415872;#35475C" dur="9s" repeatCount="indefinite"/>
+      <stop offset="50%" stop-color="#4A7FBE" stop-opacity="0.76">
+        <animate attributeName="stop-color" values="#4A7FBE;#365D8F;#5866B8;#4A7FBE" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#232A33" stop-opacity="0.9">
-        <animate attributeName="stop-color" values="#232A33;#415872;#2A313B;#232A33" dur="9s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#345B8C" stop-opacity="0.9">
+        <animate attributeName="stop-color" values="#345B8C;#4680BF;#5866B8;#345B8C" dur="8s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
   </defs>
@@ -42,21 +42,21 @@
     <text x="28" y="36" class="body">Desarrollador de software multiplataforma en <tspan class="hi">Málaga</tspan>, cursando el <tspan class="hi">Máster de FP en IA y Big Data</tspan> (<tspan class="bl">CPIFP Alan Turing</tspan>, 600 h Dual)</text>
     <text x="28" y="57" class="body">tras completar <tspan class="hi">DAM</tspan>. Construyo soluciones completas: pipelines en <tspan class="bl">streaming</tspan>, aplicaciones <tspan class="hi">RAG y LLMs</tspan>, APIs e interfaces web y móvil.</text>
 
-    <line x1="28" y1="74" x2="820" y2="74" stroke="#1C2430" stroke-width="1"/>
+    <line x1="28" y1="74" x2="820" y2="74" stroke="#1B2330" stroke-width="1"/>
 
     <!-- Row 1 -->
-    <rect x="28" y="86" width="110" height="22" rx="6" fill="#203145" fill-opacity="0.2" stroke="url(#innerBorder)" stroke-width="1.35"/>
+    <rect x="28" y="86" width="110" height="22" rx="6" fill="#20497D" fill-opacity="0.2" stroke="url(#innerBorder)" stroke-width="1.35"/>
     <text x="83" y="101" text-anchor="middle" class="lbl">EXPERIENCIA</text>
     <text x="150" y="101.5" class="val">2× Dual en <tspan class="hi">VIEWNEXT</tspan> (2025 y 2026) · Scrum, Oracle → <tspan class="bl">Spring Boot + React</tspan>, Docker, Figma y Bruno.</text>
 
     <!-- Row 2 -->
-    <rect x="28" y="114" width="110" height="22" rx="6" fill="#587796" fill-opacity="0.15" stroke="url(#innerBorder)" stroke-width="1.35"/>
-    <text x="83" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#94B0CC" letter-spacing="0.4">IDIOMAS</text>
+    <rect x="28" y="114" width="110" height="22" rx="6" fill="#DA9B40" fill-opacity="0.15" stroke="url(#innerBorder)" stroke-width="1.35"/>
+    <text x="83" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#E6BE73" letter-spacing="0.4">IDIOMAS</text>
     <text x="150" y="129.5" class="val">Español (nativo) · Inglés <tspan class="am">C1 Advanced Cambridge</tspan> (ID: C7489188) · Francés y japonés (básico).</text>
 
     <!-- Row 3 -->
-    <rect x="28" y="142" width="110" height="22" rx="6" fill="#467367" fill-opacity="0.14" stroke="url(#innerBorder)" stroke-width="1.35"/>
-    <text x="83" y="157" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#88ADA2" letter-spacing="0.4">CV WEB</text>
+    <rect x="28" y="142" width="110" height="22" rx="6" fill="#37A37C" fill-opacity="0.14" stroke="url(#innerBorder)" stroke-width="1.35"/>
+    <text x="83" y="157" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#7CD1AE" letter-spacing="0.4">CV WEB</text>
     <text x="150" y="157.5" class="val">Detalle actualizado (ES/EN y exportación PDF/A4) en <tspan class="bl">almucero.github.io/CV</tspan>  →</text>
   </g>
   <rect x="1.5" y="1.5" width="845" height="187" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>

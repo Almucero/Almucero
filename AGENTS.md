@@ -22,8 +22,8 @@ Cuando cambie la información profesional o académica en el futuro (nuevas expe
      - `06 · Actividad en GitHub` (`sec-06-activity.svg` + `activity-grid.svg`)
   2. **La cantidad, proporción y ancho de las tarjetas:** todas las secciones ocupan exactamente el **100 % del ancho del contenedor** (`848px` de referencia), alineadas de extremo a extremo.
   3. **El sistema visual y bordes animados:**
-     - Degradado de fondo oscuro integrado con la interfaz de GitHub (`#11161D` → `#151C24` → `#1A2431`).
-     - **Todas** las tarjetas (principales, cabeceras de sección, tarjetas pequeñas/botones, etiquetas internas de `card-about-v2.svg`, píldoras de fecha en `card-timeline.svg`, etiquetas tecnológicas en `proj-*.svg`, las 4 subtarjetas dentro de `card-certs.svg` y todas las tarjetas internas de categoría y tecnología dentro de `card-stack.svg`) llevan el **borde animado rotativo `url(#borderGrad)` / `url(#innerBorder)`** en tonalidades sobrias gris pizarra y azul acero oscuro acordes a GitHub (`#262D36` / `#30363D` / `#3B4F66` / `#47617E`, `dur="9s"`), sin colores neón ni dorados.
+     - Degradado de fondo oscuro integrado con la interfaz de GitHub (`#11161D` → `#151C24` → `#1A2533`), combinando esa base sobria con acentos de color moderados (azul acero, índigo suave, verde esmeralda, ámbar cálido y coral suave) en títulos, terminal, barra de escritura, puntos/fechas de trayectoria, tarjetas de enlace, categorías y gráficas.
+     - **Todas** las tarjetas llevan el **borde animado rotativo `url(#borderGrad)` / `url(#innerBorder)`** en tonos azul medio e índigo equilibrados (`#3B689E` / `#4175B5` / `#568FD1` / `#6372C7`, `dur="8s"`), vivos pero sin efecto neón ni dorado.
      - Las 4 tarjetas de proyectos (`proj-*.svg`) **no** llevan barra sólida superior de color.
   4. **Las separaciones verticales y horizontales:**
      - Separación uniforme entre bloques independientes; las subtarjetas acopladas a una tarjeta padre (`card-timeline.svg`, `btn-dual-*.svg`, `proj-*.svg`) integran ~`7–8px` de margen inferior transparente dentro de su propio `viewBox` y se unen con `<br/>` dentro del mismo `<p align="center">`.

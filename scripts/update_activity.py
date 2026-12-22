@@ -18,20 +18,20 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 ASSETS_DIR = REPO_ROOT / "assets"
 
 LANG_COLORS = {
-    "HTML": "#9E4B3B",
-    "Jupyter Notebook": "#9A5730",
-    "C#": "#5E5296",
-    "TypeScript": "#3F6B9C",
-    "Java": "#866232",
-    "Kotlin": "#7662A8",
-    "Python": "#3E6588",
-    "CSS": "#594178",
-    "TSQL": "#966E2E",
-    "JavaScript": "#9E9652",
-    "SCSS": "#88496B",
-    "PowerShell": "#6387AB",
-    "Shell": "#5E8C4A",
-    "C++": "#964660",
+    "HTML": "#CC5539",
+    "Jupyter Notebook": "#C86524",
+    "C#": "#7763CC",
+    "TypeScript": "#3F7FC4",
+    "Java": "#AA762B",
+    "Kotlin": "#9A78E3",
+    "Python": "#437AA8",
+    "CSS": "#72499E",
+    "TSQL": "#C88922",
+    "JavaScript": "#D4C65E",
+    "SCSS": "#B35886",
+    "PowerShell": "#569ECF",
+    "Shell": "#79C250",
+    "C++": "#D05379",
 }
 
 MONTHS_ES = [
@@ -144,7 +144,7 @@ def fetch_rest_stats_and_langs(token: str):
     top_langs = []
     for lname, bcount in sorted_langs:
         pct = (bcount / tot_bytes) * 100.0
-        color = LANG_COLORS.get(lname, "#6A8CAF")
+        color = LANG_COLORS.get(lname, "#5F9AD9")
         top_langs.append((lname, pct, color))
 
     return {
@@ -278,14 +278,14 @@ def fetch_contributions_and_streaks(created_at: str):
 
 
 BORDER_GRAD = """    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#30363D" stop-opacity="0.95">
-        <animate attributeName="stop-color" values="#30363D;#3D526B;#262D36;#30363D" dur="9s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#4175B5" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#4175B5;#6372C7;#4F8ED1;#4175B5" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="50%" stop-color="#3B4F66" stop-opacity="0.8">
-        <animate attributeName="stop-color" values="#3B4F66;#28303A;#47617E;#3B4F66" dur="9s" repeatCount="indefinite"/>
+      <stop offset="50%" stop-color="#568FD1" stop-opacity="0.82">
+        <animate attributeName="stop-color" values="#568FD1;#3E6DA8;#6372C7;#568FD1" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#262D36" stop-opacity="0.95">
-        <animate attributeName="stop-color" values="#262D36;#47617E;#30363D;#262D36" dur="9s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#3B689E" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#3B689E;#4F8ED1;#6372C7;#3B689E" dur="8s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>"""
 
@@ -339,12 +339,12 @@ def build_activity_grid_svg(stats: dict, streak: dict) -> str:
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#11161D"/>
       <stop offset="60%" stop-color="#151C24"/>
-      <stop offset="100%" stop-color="#1A2431"/>
+      <stop offset="100%" stop-color="#1A2533"/>
     </linearGradient>
     <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#5B7B9C"/>
-      <stop offset="55%" stop-color="#476380"/>
-      <stop offset="100%" stop-color="#364B63"/>
+      <stop offset="0%" stop-color="#5B98DC"/>
+      <stop offset="55%" stop-color="#487BBF"/>
+      <stop offset="100%" stop-color="#606EC2"/>
     </linearGradient>
 {BORDER_GRAD}
     <clipPath id="cpL"><rect x="1.5" y="1.5" width="414.5" height="199" rx="14"/></clipPath>
@@ -352,15 +352,15 @@ def build_activity_grid_svg(stats: dict, streak: dict) -> str:
     <clipPath id="cpB"><rect x="1.5" y="216.5" width="845" height="165" rx="14"/></clipPath>
     <clipPath id="barClip"><rect x="456" y="52" width="366" height="8" rx="4"/></clipPath>
     <style>
-      .hd {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #88A6C4; }}
-      .lbl {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.6px; font-weight: 600; fill: #AEB8C4; }}
+      .hd {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #85B3E3; }}
+      .lbl {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.6px; font-weight: 600; fill: #B6C2CF; }}
       .val {{ font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 13px; font-weight: 700; fill: #E6EDF3; }}
-      .lang {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11.4px; font-weight: 600; fill: #C2CBD4; }}
-      .lpct {{ font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 10.6px; font-weight: 500; fill: #7E8B99; }}
+      .lang {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11.4px; font-weight: 600; fill: #CFD8E3; }}
+      .lpct {{ font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 10.6px; font-weight: 500; fill: #8896A6; }}
       .num {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 27px; font-weight: 800; fill: #E6EDF3; }}
-      .slbl {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #AEB8C4; }}
-      .slbl-hi {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #88A6C4; }}
-      .dt {{ font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 10.8px; fill: #7E8B99; }}
+      .slbl {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #B6C2CF; }}
+      .slbl-hi {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #85B3E3; }}
+      .dt {{ font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 10.8px; fill: #8896A6; }}
     </style>
   </defs>
 
@@ -370,21 +370,21 @@ def build_activity_grid_svg(stats: dict, streak: dict) -> str:
     <text x="26" y="34" class="hd">Estadísticas de GitHub</text>
 
     <!-- Row 1: Estrellas totales -->
-    <g transform="translate(26,53)" fill="none" stroke="#567699" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(26,53)" fill="none" stroke="#4D88CC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <polygon points="7.5,1 9.5,5.2 14,5.8 10.7,9 11.5,13.5 7.5,11.3 3.5,13.5 4.3,9 1,5.8 5.5,5.2"/>
     </g>
     <text x="50" y="65" class="lbl">Estrellas totales:</text>
     <text x="252" y="65" text-anchor="end" class="val">{fmt_int_es(stats['stars'])}</text>
 
     <!-- Row 2: Commits totales -->
-    <g transform="translate(26,80)" fill="none" stroke="#567699" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(26,80)" fill="none" stroke="#4D88CC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="7.5" cy="7.5" r="6"/><polyline points="7.5,4 7.5,7.5 10,9.2"/>
     </g>
     <text x="50" y="92" class="lbl">Commits totales:</text>
     <text x="252" y="92" text-anchor="end" class="val">{fmt_int_es(stats['commits'])}</text>
 
     <!-- Row 3: PRs totales -->
-    <g transform="translate(26,107)" fill="none" stroke="#567699" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(26,107)" fill="none" stroke="#4D88CC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="4" cy="3.5" r="2"/><circle cx="4" cy="11.5" r="2"/><circle cx="11" cy="11.5" r="2"/>
       <line x1="4" y1="5.5" x2="4" y2="9.5"/><path d="M11 9.5V6a2.5 2.5 0 0 0-2.5-2.5H7"/>
     </g>
@@ -392,23 +392,23 @@ def build_activity_grid_svg(stats: dict, streak: dict) -> str:
     <text x="252" y="119" text-anchor="end" class="val">{fmt_int_es(stats['prs'])}</text>
 
     <!-- Row 4: Issues totales -->
-    <g transform="translate(26,134)" fill="none" stroke="#567699" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="7.5" cy="7.5" r="6"/><line x1="7.5" y1="4.5" x2="7.5" y2="8"/><circle cx="7.5" cy="10.7" r="0.5" fill="#567699"/>
+    <g transform="translate(26,134)" fill="none" stroke="#4D88CC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="7.5" cy="7.5" r="6"/><line x1="7.5" y1="4.5" x2="7.5" y2="8"/><circle cx="7.5" cy="10.7" r="0.5" fill="#4D88CC"/>
     </g>
     <text x="50" y="146" class="lbl">Issues totales:</text>
     <text x="252" y="146" text-anchor="end" class="val">{fmt_int_es(stats['issues'])}</text>
 
     <!-- Row 5: Repositorios públicos -->
-    <g transform="translate(26,161)" fill="none" stroke="#567699" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(26,161)" fill="none" stroke="#4D88CC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <path d="M2.5 2.5h10v10h-10z" rx="2"/><line x1="5.5" y1="2.5" x2="5.5" y2="12.5"/>
     </g>
     <text x="50" y="173" class="lbl">Repositorios públicos:</text>
     <text x="252" y="173" text-anchor="end" class="val">{fmt_int_es(stats['public_repos'])}</text>
 
     <!-- Right-side visual ring with GitHub Octocat mark -->
-    <circle cx="334" cy="112" r="50" fill="none" stroke="#1C2430" stroke-width="7"/>
+    <circle cx="334" cy="112" r="50" fill="none" stroke="#1B2330" stroke-width="7"/>
     <circle cx="334" cy="112" r="50" fill="none" stroke="url(#ringGrad)" stroke-width="7" stroke-dasharray="256 314.16" stroke-linecap="round" transform="rotate(-90 334 112)"/>
-    <g transform="translate(309.2,87.2) scale(3.1)" fill="#C2CBD4">
+    <g transform="translate(309.2,87.2) scale(3.1)" fill="#CFD8E3">
       <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
     </g>
   </g>
@@ -430,8 +430,8 @@ def build_activity_grid_svg(stats: dict, streak: dict) -> str:
     <rect x="1.5" y="216.5" width="845" height="165" fill="url(#bg)"/>
     <g transform="translate(0,215)">
       <!-- Column dividers -->
-      <line x1="283" y1="28" x2="283" y2="140" stroke="#1C2430" stroke-width="1.4"/>
-      <line x1="565" y1="28" x2="565" y2="140" stroke="#1C2430" stroke-width="1.4"/>
+      <line x1="283" y1="28" x2="283" y2="140" stroke="#1B2330" stroke-width="1.4"/>
+      <line x1="565" y1="28" x2="565" y2="140" stroke="#1B2330" stroke-width="1.4"/>
 
       <!-- Column 1: Contribuciones totales -->
       <text x="142" y="72" text-anchor="middle" class="num">{fmt_int_es(streak['total_contributions'])}</text>
@@ -439,9 +439,9 @@ def build_activity_grid_svg(stats: dict, streak: dict) -> str:
       <text x="142" y="128" text-anchor="middle" class="dt">{first_str}</text>
 
       <!-- Column 2: Racha actual -->
-      <circle cx="424" cy="64" r="34" fill="none" stroke="#567699" stroke-width="4.8"/>
+      <circle cx="424" cy="64" r="34" fill="none" stroke="#4D88CC" stroke-width="4.8"/>
       <circle cx="424" cy="29" r="9" fill="#151C24"/>
-      <path d="M424 19c1.5 3.2 4.8 5.1 4.8 8.7a4.8 4.8 0 0 1-9.6 0c0-2.2 1.2-4.1 2.4-5.4.1 1.4.9 2.3 1.9 2.6-.4-1.9.1-4.1.5-5.9z" fill="#587796"/>
+      <path d="M424 19c1.5 3.2 4.8 5.1 4.8 8.7a4.8 4.8 0 0 1-9.6 0c0-2.2 1.2-4.1 2.4-5.4.1 1.4.9 2.3 1.9 2.6-.4-1.9.1-4.1.5-5.9z" fill="#DA9B40"/>
       <text x="424" y="73" text-anchor="middle" class="num">{fmt_int_es(streak['current_len'])}</text>
       <text x="424" y="121" text-anchor="middle" class="slbl-hi">Racha actual</text>
       <text x="424" y="143" text-anchor="middle" class="dt">{cur_range}</text>
