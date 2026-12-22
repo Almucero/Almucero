@@ -15,13 +15,18 @@
   <a href="https://almucero.github.io/CV/">
     <img src="https://img.shields.io/badge/CV%20Web-Ver%20en%20vivo-2563EB?style=for-the-badge&logo=githubpages&logoColor=white" alt="CV Web en vivo" />
   </a>
+  <a href="https://github.com/Almucero/CV">
+    <img src="https://img.shields.io/badge/Repo%20CV-Almucero%2FCV-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio del CV" />
+  </a>
   <a href="https://www.linkedin.com/in/almucero/">
     <img src="https://img.shields.io/badge/LinkedIn-almucero-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:alvarokilor@gmail.com">
     <img src="https://img.shields.io/badge/Email-alvarokilor%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Ingl%C3%A9s-Cambridge%20C1-D97706?style=for-the-badge" alt="Cambridge C1" />
+  <a href="https://almucero.github.io/CV/#certificaciones">
+    <img src="https://img.shields.io/badge/Ingl%C3%A9s-Cambridge%20C1-D97706?style=for-the-badge" alt="Cambridge C1" />
+  </a>
   <img src="https://komarev.com/ghpvc/?username=Almucero&style=for-the-badge&color=1E293B&label=VISITAS" alt="Visitas al perfil" />
 </p>
 
@@ -49,9 +54,9 @@ Desarrollador de software multiplataforma residente en **Málaga**, actualmente 
 | Etapa | Organización | Detalle | Periodo |
 | --- | --- | --- | --- |
 | **Máster FP IA y Big Data** | CPIFP Alan Turing (PTA) | Curso de Especialización · 600 h · Modalidad Dual | Oct 2026 — Jun 2027 |
-| **Becario de Desarrollo** | VIEWNEXT (The Green Ray) | 2º DAM Dual · HiveFive (SOA/OSB + JET → Spring Boot + React) | Ene 2026 — May 2026 |
+| **Becario de Desarrollo** | VIEWNEXT (The Green Ray) | 2º DAM Dual · HiveFive (SOA/OSB + JET → Spring Boot + React) · [Entregables](https://github.com/Almucero/Dual-ViewNext-2DAM) | Ene 2026 — May 2026 |
 | **CFGS DAM** | CPIFP Alan Turing (PTA) | Desarrollo de Aplicaciones Multiplataforma | Sept 2024 — Jun 2026 |
-| **Becario de Desarrollo** | VIEWNEXT (Málaga) | 1º DAM Dual · Oracle JET, TS/JS, HTML5, CSS3, Node.js, Agile | Abr 2025 — May 2025 |
+| **Becario de Desarrollo** | VIEWNEXT (Málaga) | 1º DAM Dual · Oracle JET, TS/JS, HTML5, CSS3, Node.js, Agile · [Entregables](https://github.com/Almucero/Dual-ViewNext_1DAM) | Abr 2025 — May 2025 |
 | **Bachillerato Tecnológico** | IES Ben al Jatib | Málaga | Sept 2022 — Jun 2024 |
 
 ---
@@ -147,6 +152,14 @@ Desarrollador de software multiplataforma residente en **Málaga**, actualmente 
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Almucero&hide_border=true&background=0d1117&ring=3b82f6&fire=f59e0b&currStreakLabel=60a5fa&sideLabels=cbd5e1&currStreakNum=f1f5f9&sideNums=f1f5f9&dates=94a3b8" />
     <img src="https://streak-stats.demolab.com/?user=Almucero&hide_border=true&background=f8fafc&ring=2563eb&fire=d97706&currStreakLabel=1d4ed8&sideLabels=334155&currStreakNum=0f172a&sideNums=0f172a&dates=64748b" alt="Racha de contribuciones" />
   </picture>
+</p>
+
+<!-- Footer quick links -->
+<p align="center">
+  <a href="https://almucero.github.io/CV/"><b>CV Web interactivo</b></a> ·
+  <a href="https://github.com/Almucero/CV">Código del CV</a> ·
+  <a href="https://www.linkedin.com/in/almucero/">LinkedIn</a> ·
+  <a href="mailto:alvarokilor@gmail.com">alvarokilor@gmail.com</a>
 </p>
 
 <!-- Footer wave -->
