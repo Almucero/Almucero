@@ -3,20 +3,18 @@
   <img width="100%" src="./assets/header-wave.svg" alt="Álvaro Jiménez Muñoz — Software Developer · IA & Big Data · Málaga" />
 </div>
 
-<!-- Animated typing subtitle -->
-<p align="center"><a href="https://almucero.github.io/CV/"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=680&height=38&lines=M%C3%A1ster+FP+en+IA+y+Big+Data+%40+CPIFP+Alan+Turing;Full-Stack+%C2%B7+Streaming+Pipelines+%C2%B7+RAG+%26+LLMs;2%C3%97+Formaci%C3%B3n+Dual+en+VIEWNEXT+(M%C3%A1laga);Ingl%C3%A9s+C1+Advanced+(Cambridge)" alt="Resumen animado" /></a></p>
-
-<!-- Quick links badges (single clean row, zero whitespace inside <a>) -->
+<!-- Quick links badges (full-width single clean row, zero whitespace inside <a>) -->
 <p align="center">
-  <a href="https://almucero.github.io/CV/"><img height="22" src="https://img.shields.io/badge/CV_Web-En_vivo-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="CV Web en vivo" /></a>&nbsp;&nbsp;<a href="https://github.com/Almucero/CV"><img height="22" src="https://img.shields.io/badge/Repo-CV-1E293B?style=flat-square&logo=github&logoColor=white" alt="Repositorio del CV" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/almucero/"><img height="22" src="https://img.shields.io/badge/LinkedIn-almucero-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:alvarokilor@gmail.com"><img height="22" src="https://img.shields.io/badge/Email-Contactar-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;<a href="https://almucero.github.io/CV/#certificaciones"><img height="22" src="https://img.shields.io/badge/Ingl%C3%A9s-C1-D97706?style=flat-square" alt="Cambridge C1" /></a>&nbsp;&nbsp;<img height="22" src="https://komarev.com/ghpvc/?username=Almucero&style=flat-square&color=334155&label=VISITAS" alt="Visitas al perfil" />
+  <a href="https://almucero.github.io/CV/"><img width="16%" src="https://img.shields.io/badge/CV_Web-En_vivo-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="CV Web en vivo" /></a>&nbsp;<a href="https://github.com/Almucero/CV"><img width="21%" src="https://img.shields.io/badge/Repo_CV-Almucero%2FCV-1E293B?style=flat-square&logo=github&logoColor=white" alt="Repositorio del CV" /></a>&nbsp;<a href="https://www.linkedin.com/in/almucero/"><img width="16%" src="https://img.shields.io/badge/LinkedIn-almucero-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="mailto:alvarokilor@gmail.com"><img width="16%" src="https://img.shields.io/badge/Email-Contactar-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;<a href="https://almucero.github.io/CV/#certificaciones"><img width="17%" src="https://img.shields.io/badge/Ingl%C3%A9s-C1_Cambridge-D97706?style=flat-square" alt="Cambridge C1" /></a>&nbsp;<img width="9%" src="https://komarev.com/ghpvc/?username=Almucero&style=flat-square&color=334155&label=VISITAS" alt="Visitas al perfil" />
 </p>
 
-<br/>
-
-<!-- Custom animated terminal snapshot -->
+<!-- Custom animated terminal snapshot (full width) -->
 <p align="center">
-  <img src="./assets/terminal-card.svg" width="820" alt="Perfil técnico de Álvaro Jiménez Muñoz" />
+  <img width="100%" src="./assets/terminal-card.svg" alt="Perfil técnico de Álvaro Jiménez Muñoz" />
 </p>
+
+<!-- Animated typing subtitle (before Sobre mí) -->
+<p align="center"><a href="https://almucero.github.io/CV/"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=680&height=36&lines=M%C3%A1ster+FP+en+IA+y+Big+Data+%40+CPIFP+Alan+Turing;Full-Stack+%C2%B7+Streaming+Pipelines+%C2%B7+RAG+%26+LLMs;2%C3%97+Formaci%C3%B3n+Dual+en+VIEWNEXT+(M%C3%A1laga);Ingl%C3%A9s+C1+Advanced+(Cambridge)" alt="Resumen animado" /></a></p>
 
 ---
 
