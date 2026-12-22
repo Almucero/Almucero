@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 201 30" width="201" height="30" role="img" aria-label="Demo · Vercel">
+  <rect x="0.8" y="0.8" width="199.4" height="28.4" rx="8" fill="#1D4ED8" stroke="#3B82F6" stroke-width="1.2"/>
+  <g transform="translate(48.4,7.5)" style="color:#FFFFFF"><circle cx="7.5" cy="7.5" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M1.5 7.5h12M7.5 1.5a9.5 9.5 0 0 1 2.5 6 9.5 9.5 0 0 1-2.5 6 9.5 9.5 0 0 1-2.5-6 9.5 9.5 0 0 1 2.5-6z" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
+  <text x="70.4" y="19.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.3" font-weight="600" fill="#FFFFFF">Demo · Vercel</text>
+</svg>
