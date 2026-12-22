@@ -323,7 +323,7 @@ def build_activity_top_svg(stats: dict) -> str:
     bar_svg = "\n".join(bar_rects)
     langs_svg = "\n".join(lang_items)
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 202" width="848" height="202" role="img" aria-label="Estadísticas de GitHub y lenguajes más usados">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 215" width="848" height="215" role="img" aria-label="Estadísticas de GitHub y lenguajes más usados">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B1120"/>

@@ -52,5 +52,4 @@
 
 <!-- 06 · Actividad en GitHub -->
 <p align="center"><img width="100%" src="./assets/sec-06-activity.svg" alt="06 · Actividad en GitHub" /></p>
-<p align="center"><a href="https://github.com/Almucero?tab=repositories"><img width="100%" src="./assets/activity-top.svg" alt="Estadísticas de GitHub y lenguajes más usados" /></a></p>
-<p align="center"><a href="https://github.com/Almucero"><img width="100%" src="./assets/activity-streak.svg" alt="Contribuciones totales y racha en GitHub" /></a></p>
+<p align="center"><a href="https://github.com/Almucero?tab=repositories"><img width="100%" src="./assets/activity-top.svg" alt="Estadísticas de GitHub y lenguajes más usados" /></a><br/><a href="https://github.com/Almucero"><img width="100%" src="./assets/activity-streak.svg" alt="Contribuciones totales y racha en GitHub" /></a></p>
