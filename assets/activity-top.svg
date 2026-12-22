@@ -51,7 +51,7 @@
       <circle cx="7.5" cy="7.5" r="6"/><polyline points="7.5,4 7.5,7.5 10,9.2"/>
     </g>
     <text x="50" y="92" class="lbl">Commits totales:</text>
-    <text x="252" y="92" text-anchor="end" class="val">782</text>
+    <text x="252" y="92" text-anchor="end" class="val">740</text>
 
     <!-- Row 3: PRs totales -->
     <g transform="translate(26,107)" fill="none" stroke="#3B82F6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -89,24 +89,24 @@
     <rect x="432" y="1.5" width="414.5" height="199" fill="url(#bg)"/>
     <text x="456" y="34" class="hd">Lenguajes más usados</text>
     <g clip-path="url(#barClip)">
-      <rect x="456.00" y="52" width="156.40" height="8" fill="#E34C26"/>
-      <rect x="612.40" y="52" width="117.20" height="8" fill="#DA5B0B"/>
-      <rect x="729.60" y="52" width="22.92" height="8" fill="#7355DD"/>
-      <rect x="752.52" y="52" width="21.20" height="8" fill="#3178C6"/>
-      <rect x="773.73" y="52" width="19.63" height="8" fill="#B07219"/>
-      <rect x="793.36" y="52" width="17.21" height="8" fill="#A97BFF"/>
-      <rect x="810.57" y="52" width="3.95" height="8" fill="#3572A5"/>
-      <rect x="814.51" y="52" width="3.17" height="8" fill="#663399"/>
+      <rect x="456.00" y="52" width="156.27" height="8" fill="#E34C26"/>
+      <rect x="612.27" y="52" width="117.10" height="8" fill="#DA5B0B"/>
+      <rect x="729.37" y="52" width="22.90" height="8" fill="#7355DD"/>
+      <rect x="752.27" y="52" width="21.19" height="8" fill="#3178C6"/>
+      <rect x="773.46" y="52" width="19.61" height="8" fill="#B07219"/>
+      <rect x="793.07" y="52" width="17.20" height="8" fill="#A97BFF"/>
+      <rect x="810.27" y="52" width="4.25" height="8" fill="#3572A5"/>
+      <rect x="814.52" y="52" width="3.17" height="8" fill="#663399"/>
       <rect x="817.68" y="52" width="2.74" height="8" fill="#E38C00"/>
-      <rect x="820.42" y="52" width="1.58" height="8" fill="#F1E05A"/>
+      <rect x="820.43" y="52" width="1.57" height="8" fill="#F1E05A"/>
     </g>
-    <circle cx="461" cy="78" r="4.2" fill="#E34C26"/><text x="472" y="82" class="lang">HTML <tspan class="lpct">42.38%</tspan></text>
-    <circle cx="461" cy="101" r="4.2" fill="#DA5B0B"/><text x="472" y="105" class="lang">Jupyter Notebook <tspan class="lpct">31.75%</tspan></text>
+    <circle cx="461" cy="78" r="4.2" fill="#E34C26"/><text x="472" y="82" class="lang">HTML <tspan class="lpct">42.34%</tspan></text>
+    <circle cx="461" cy="101" r="4.2" fill="#DA5B0B"/><text x="472" y="105" class="lang">Jupyter Notebook <tspan class="lpct">31.73%</tspan></text>
     <circle cx="461" cy="124" r="4.2" fill="#7355DD"/><text x="472" y="128" class="lang">C# <tspan class="lpct">6.21%</tspan></text>
-    <circle cx="461" cy="147" r="4.2" fill="#3178C6"/><text x="472" y="151" class="lang">TypeScript <tspan class="lpct">5.75%</tspan></text>
-    <circle cx="461" cy="170" r="4.2" fill="#B07219"/><text x="472" y="174" class="lang">Java <tspan class="lpct">5.32%</tspan></text>
+    <circle cx="461" cy="147" r="4.2" fill="#3178C6"/><text x="472" y="151" class="lang">TypeScript <tspan class="lpct">5.74%</tspan></text>
+    <circle cx="461" cy="170" r="4.2" fill="#B07219"/><text x="472" y="174" class="lang">Java <tspan class="lpct">5.31%</tspan></text>
     <circle cx="657" cy="78" r="4.2" fill="#A97BFF"/><text x="668" y="82" class="lang">Kotlin <tspan class="lpct">4.66%</tspan></text>
-    <circle cx="657" cy="101" r="4.2" fill="#3572A5"/><text x="668" y="105" class="lang">Python <tspan class="lpct">1.07%</tspan></text>
+    <circle cx="657" cy="101" r="4.2" fill="#3572A5"/><text x="668" y="105" class="lang">Python <tspan class="lpct">1.15%</tspan></text>
     <circle cx="657" cy="124" r="4.2" fill="#663399"/><text x="668" y="128" class="lang">CSS <tspan class="lpct">0.86%</tspan></text>
     <circle cx="657" cy="147" r="4.2" fill="#E38C00"/><text x="668" y="151" class="lang">TSQL <tspan class="lpct">0.74%</tspan></text>
     <circle cx="657" cy="170" r="4.2" fill="#F1E05A"/><text x="668" y="174" class="lang">JavaScript <tspan class="lpct">0.43%</tspan></text>
