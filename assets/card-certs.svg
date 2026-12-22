@@ -11,6 +11,17 @@
       .ci { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11.4px; fill: #94A3B8; }
       .yr { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 10.5px; font-weight: 700; }
     </style>
+      <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.85">
+        <animate attributeName="stop-color" values="#3B82F6;#6366F1;#F59E0B;#3B82F6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.55">
+        <animate attributeName="stop-color" values="#6366F1;#38BDF8;#3B82F6;#6366F1" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.85">
+        <animate attributeName="stop-color" values="#2563EB;#F59E0B;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
   </defs>
   <g clip-path="url(#cp)">
     <rect x="1.5" y="1.5" width="845" height="185" fill="url(#bg)"/>
@@ -42,5 +53,5 @@
     <!-- Bottom CTA bar -->
     <text x="424" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#93C5FD">Ver las 12 credenciales verificadas en almucero.github.io/CV/#certificaciones  →</text>
   </g>
-  <rect x="1.5" y="1.5" width="845" height="185" rx="14" fill="none" stroke="#1E3A8A" stroke-opacity="0.85" stroke-width="1.4"/>
+  <rect x="1.5" y="1.5" width="845" height="185" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
 </svg>

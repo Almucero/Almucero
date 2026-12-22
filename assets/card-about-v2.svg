@@ -14,6 +14,17 @@
       .lbl { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; font-size: 11px; font-weight: 700; fill: #93C5FD; letter-spacing: 0.4px; }
       .val { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.5px; fill: #CBD5E1; }
     </style>
+      <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.85">
+        <animate attributeName="stop-color" values="#3B82F6;#6366F1;#F59E0B;#3B82F6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.55">
+        <animate attributeName="stop-color" values="#6366F1;#38BDF8;#3B82F6;#6366F1" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.85">
+        <animate attributeName="stop-color" values="#2563EB;#F59E0B;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
   </defs>
   <g clip-path="url(#cp)">
     <rect x="1.5" y="1.5" width="845" height="187" fill="url(#bg)"/>
@@ -37,5 +48,5 @@
     <text x="83" y="157" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#6EE7B7" letter-spacing="0.4">CV WEB</text>
     <text x="150" y="157.5" class="val">Detalle actualizado (ES/EN y exportación PDF/A4) en <tspan class="bl">almucero.github.io/CV</tspan>  →</text>
   </g>
-  <rect x="1.5" y="1.5" width="845" height="187" rx="14" fill="none" stroke="#1E3A8A" stroke-opacity="0.85" stroke-width="1.4"/>
+  <rect x="1.5" y="1.5" width="845" height="187" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
 </svg>
