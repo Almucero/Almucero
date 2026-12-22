@@ -22,7 +22,7 @@
     <text x="35" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="13" font-weight="800" fill="#FFFFFF">02</text>
     <text x="64" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="800" fill="#FFFFFF" letter-spacing="-0.3">Trayectoria y formación</text>
     <rect x="734" y="15" width="96" height="22" rx="11" fill="#1E3A8A" fill-opacity="0.55" stroke="#3B82F6" stroke-opacity="0.5" stroke-width="1"/>
-    <text x="782" y="29.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#93C5FD" letter-spacing="0.8">5 ETAPAS</text>
+    <text x="782" y="29.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#93C5FD" letter-spacing="0.8">4 ETAPAS</text>
     <rect x="1" y="49" width="846" height="2" fill="url(#line)"/>
   </g>
   <rect x="1" y="1" width="846" height="50" rx="11" fill="none" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.2"/>
