@@ -15,6 +15,17 @@
         <animate attributeName="stop-color" values="#2563EB;#F59E0B;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
+    <linearGradient id="innerBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#3B82F6;#6366F1;#F59E0B;#3B82F6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.72">
+        <animate attributeName="stop-color" values="#6366F1;#38BDF8;#3B82F6;#6366F1" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#2563EB;#F59E0B;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
   </defs>
   <g clip-path="url(#cp)">
     <rect x="1" y="1" width="410" height="138" fill="url(#bg)"/>
@@ -23,11 +34,11 @@
     <text x="18" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Observatorio de Actividad Sísmica</text>
     <text x="18" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#CBD5E1">Pipeline en streaming desde USGS, Shapely, Kafka,</text>
     <text x="18" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#CBD5E1">PostgreSQL 17 / Supabase y globo 3D interactivo.</text>
-    <rect x="18" y="106" width="52" height="20" rx="5" fill="#1E293B" stroke="#334155"/><text x="44" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">Kafka</text>
-    <rect x="76" y="106" width="76" height="20" rx="5" fill="#1E293B" stroke="#334155"/><text x="114" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">PostgreSQL</text>
-    <rect x="158" y="106" width="72" height="20" rx="5" fill="#1E293B" stroke="#334155"/><text x="194" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">Angular 20</text>
-    <rect x="236" y="106" width="66" height="20" rx="5" fill="#1E293B" stroke="#334155"/><text x="269" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">Three.js</text>
-    <rect x="308" y="106" width="56" height="20" rx="5" fill="#1E293B" stroke="#334155"/><text x="336" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">Docker</text>
+    <rect x="18" y="106" width="52" height="20" rx="5" fill="#0B1120" fill-opacity="0.78" stroke="url(#innerBorder)" stroke-width="1.3"/><text x="44" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">Kafka</text>
+    <rect x="76" y="106" width="76" height="20" rx="5" fill="#0B1120" fill-opacity="0.78" stroke="url(#innerBorder)" stroke-width="1.3"/><text x="114" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">PostgreSQL</text>
+    <rect x="158" y="106" width="72" height="20" rx="5" fill="#0B1120" fill-opacity="0.78" stroke="url(#innerBorder)" stroke-width="1.3"/><text x="194" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">Angular 20</text>
+    <rect x="236" y="106" width="66" height="20" rx="5" fill="#0B1120" fill-opacity="0.78" stroke="url(#innerBorder)" stroke-width="1.3"/><text x="269" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">Three.js</text>
+    <rect x="308" y="106" width="56" height="20" rx="5" fill="#0B1120" fill-opacity="0.78" stroke="url(#innerBorder)" stroke-width="1.3"/><text x="336" y="119.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#93C5FD">Docker</text>
   </g>
   <rect x="1" y="1" width="410" height="138" rx="12" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
 </svg>

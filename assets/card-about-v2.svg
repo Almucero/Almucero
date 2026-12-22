@@ -25,6 +25,17 @@
         <animate attributeName="stop-color" values="#2563EB;#F59E0B;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
+    <linearGradient id="innerBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#3B82F6;#6366F1;#F59E0B;#3B82F6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.72">
+        <animate attributeName="stop-color" values="#6366F1;#38BDF8;#3B82F6;#6366F1" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#2563EB;#F59E0B;#6366F1;#2563EB" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
   </defs>
   <g clip-path="url(#cp)">
     <rect x="1.5" y="1.5" width="845" height="187" fill="url(#bg)"/>
@@ -34,17 +45,17 @@
     <line x1="28" y1="74" x2="820" y2="74" stroke="#1E293B" stroke-width="1"/>
 
     <!-- Row 1 -->
-    <rect x="28" y="86" width="110" height="22" rx="6" fill="#1D4ED8" fill-opacity="0.22" stroke="#3B82F6" stroke-opacity="0.4"/>
+    <rect x="28" y="86" width="110" height="22" rx="6" fill="#1D4ED8" fill-opacity="0.2" stroke="url(#innerBorder)" stroke-width="1.35"/>
     <text x="83" y="101" text-anchor="middle" class="lbl">EXPERIENCIA</text>
     <text x="150" y="101.5" class="val">2× Dual en <tspan class="hi">VIEWNEXT</tspan> (2025 y 2026) · Scrum, Oracle → <tspan class="bl">Spring Boot + React</tspan>, Docker, Figma y Bruno.</text>
 
     <!-- Row 2 -->
-    <rect x="28" y="114" width="110" height="22" rx="6" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <rect x="28" y="114" width="110" height="22" rx="6" fill="#F59E0B" fill-opacity="0.15" stroke="url(#innerBorder)" stroke-width="1.35"/>
     <text x="83" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#FCD34D" letter-spacing="0.4">IDIOMAS</text>
     <text x="150" y="129.5" class="val">Español (nativo) · Inglés <tspan class="am">C1 Advanced Cambridge</tspan> (ID: C7489188) · Francés y japonés (básico).</text>
 
     <!-- Row 3 -->
-    <rect x="28" y="142" width="110" height="22" rx="6" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.4"/>
+    <rect x="28" y="142" width="110" height="22" rx="6" fill="#10B981" fill-opacity="0.14" stroke="url(#innerBorder)" stroke-width="1.35"/>
     <text x="83" y="157" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#6EE7B7" letter-spacing="0.4">CV WEB</text>
     <text x="150" y="157.5" class="val">Detalle actualizado (ES/EN y exportación PDF/A4) en <tspan class="bl">almucero.github.io/CV</tspan>  →</text>
   </g>
