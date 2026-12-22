@@ -33,7 +33,7 @@
     <line x1="565" y1="28" x2="565" y2="140" stroke="#1E293B" stroke-width="1.4"/>
 
     <!-- Column 1: Contribuciones totales -->
-    <text x="142" y="72" text-anchor="middle" class="num">1.234</text>
+    <text x="142" y="72" text-anchor="middle" class="num">1.237</text>
     <text x="142" y="104" text-anchor="middle" class="lbl">Contribuciones totales</text>
     <text x="142" y="128" text-anchor="middle" class="dt">29 may 2021 – Presente</text>
 

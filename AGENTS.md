@@ -18,7 +18,7 @@ Cuando cambie la información profesional o académica en el futuro (nuevas expe
      - `02 · Trayectoria y formación` (`sec-02-timeline.svg` + `card-timeline.svg` + fila de 2 entregables `btn-dual-*.svg` + fila de 3 repositorios de curso `btn-curso-*.svg`)
      - `03 · Proyectos destacados` (`sec-03-projects.svg` + cuadrícula 2×2 de exactamente **4 proyectos destacados** `proj-*.svg` con sus botones inferiores acoplados `btn-*.svg`)
      - `04 · Stack técnico` (`sec-04-stack.svg` + `card-stack.svg` con 6 filas exactas)
-     - `05 · Certificaciones clave` (`sec-05-certs.svg` + `card-certs.svg` con cuadrícula 2×2 de 4 bloques + línea CTA inferior)
+     - `05 · Certificaciones clave` (`sec-05-certs.svg` + `card-certs.svg` con 4 tarjetas independientes en cuadrícula 2×2, sin recuadro contenedor exterior ni texto CTA inferior)
      - `06 · Actividad en GitHub` (`sec-06-activity.svg` + `activity-top.svg` + `activity-streak.svg`)
   2. **La cantidad, proporción y ancho de las tarjetas:** todas las secciones ocupan exactamente el **100 % del ancho del contenedor** (`848px` de referencia), alineadas de extremo a extremo.
   3. **El sistema visual y bordes animados:**
@@ -40,7 +40,7 @@ Cuando cambie la información profesional o académica en el futuro (nuevas expe
 | **02 · Trayectoria** | `assets/card-timeline.svg`, `assets/btn-dual-*.svg`, `assets/btn-curso-*.svg` | Orden cronológico inverso coherente en la línea temporal. Si se añade una 5.ª etapa en el futuro, aumentar proporcionalmente `height`/`viewBox` de `card-timeline.svg` (+50px por etapa) conservando los `8.5px` transparentes inferiores (`viewBox_h = rect_h + 10`) y mantener las 2 filas inferiores al `49.45%` (`×2`) y `32.6%` (`×3`) con `&nbsp;&nbsp;`. |
 | **03 · Proyectos (4)** | `assets/proj-*.svg`, `assets/btn-*.svg`, `README.md` | Mantener siempre la cuadrícula 2×2 de **4 proyectos destacados** (`viewBox="0 0 412 147"`, cuerpo `height="138"` para conservar el hueco acoplado de `7px` con sus botones). |
 | **04 · Stack técnico** | `scripts/build_stack.py` → genera `assets/card-stack.svg` | **No editar `card-stack.svg` a mano.** Editar la lista `ROWS` en `scripts/build_stack.py` y ejecutar `python scripts/build_stack.py`: el script ajusta automáticamente los anchos para que las 6 filas empiecen exactamente en `x=162` y terminen exactamente en `x=828` con `borderGrad`. Actualizar también el `alt` en `README.md`. |
-| **05 · Certificados** | `assets/card-certs.svg`, `README.md` (`alt`) | Mantener los 4 bloques internos (`2×2`) con `stroke="url(#borderGrad)"` y actualizar la cifra total en el texto CTA inferior y en la píldora derecha de `assets/sec-05-certs.svg` (`XX VERIFICADAS`). |
+| **05 · Certificados** | `assets/card-certs.svg`, `README.md` (`alt`) | Mantener las 4 tarjetas independientes en cuadrícula `2×2` (sin recuadro exterior ni línea CTA inferior), cada una con `stroke="url(#borderGrad)"`. Actualizar la cifra total en la píldora derecha de `assets/sec-05-certs.svg` (`XX VERIFICADAS`). |
 | **06 · Actividad** | `scripts/update_activity.py` (automático vía `.github/workflows/update-activity.yml`) | Se actualiza solo cada día en GitHub Actions (o ejecutando `python scripts/update_activity.py`). Mantener título limpio `Estadísticas de GitHub` y métricas generales/históricas (sin `"El año pasado"`). |
 
 ---
