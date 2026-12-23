@@ -55,7 +55,7 @@
       <circle cx="7.5" cy="7.5" r="6"/><polyline points="7.5,4 7.5,7.5 10,9.2"/>
     </g>
     <text x="50" y="92" class="lbl">Commits totales:</text>
-    <text x="252" y="92" text-anchor="end" class="val">789</text>
+    <text x="252" y="92" text-anchor="end" class="val">784</text>
 
     <!-- Row 3: PRs totales -->
     <g transform="translate(26,107)" fill="none" stroke="#4D88CC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -93,27 +93,27 @@
     <rect x="432" y="1.5" width="414.5" height="199" fill="url(#bg)"/>
     <text x="456" y="34" class="hd">Lenguajes más usados</text>
     <g clip-path="url(#barClip)">
-      <rect x="456.00" y="52" width="156.22" height="8" fill="#CC5539"/>
-      <rect x="612.22" y="52" width="117.06" height="8" fill="#C86524"/>
-      <rect x="729.29" y="52" width="22.90" height="8" fill="#7763CC"/>
-      <rect x="752.18" y="52" width="21.18" height="8" fill="#3F7FC4"/>
-      <rect x="773.36" y="52" width="19.61" height="8" fill="#AA762B"/>
-      <rect x="792.97" y="52" width="17.19" height="8" fill="#9A78E3"/>
-      <rect x="810.16" y="52" width="4.36" height="8" fill="#437AA8"/>
-      <rect x="814.52" y="52" width="3.16" height="8" fill="#72499E"/>
-      <rect x="817.69" y="52" width="2.74" height="8" fill="#C88922"/>
-      <rect x="820.43" y="52" width="1.57" height="8" fill="#D4C65E"/>
+      <rect x="456.00" y="52" width="156.10" height="8" fill="#CC5539"/>
+      <rect x="612.10" y="52" width="116.94" height="8" fill="#C86524"/>
+      <rect x="729.04" y="52" width="22.87" height="8" fill="#7763CC"/>
+      <rect x="751.91" y="52" width="21.16" height="8" fill="#3F7FC4"/>
+      <rect x="773.07" y="52" width="19.59" height="8" fill="#AA762B"/>
+      <rect x="792.66" y="52" width="17.17" height="8" fill="#9A78E3"/>
+      <rect x="809.83" y="52" width="4.34" height="8" fill="#437AA8"/>
+      <rect x="814.17" y="52" width="3.35" height="8" fill="#72499E"/>
+      <rect x="817.52" y="52" width="2.74" height="8" fill="#C88922"/>
+      <rect x="820.26" y="52" width="1.74" height="8" fill="#D4C65E"/>
     </g>
-    <circle cx="461" cy="78" r="4.2" fill="#CC5539"/><text x="472" y="82" class="lang">HTML <tspan class="lpct">42.33%</tspan></text>
-    <circle cx="461" cy="101" r="4.2" fill="#C86524"/><text x="472" y="105" class="lang">Jupyter Notebook <tspan class="lpct">31.72%</tspan></text>
+    <circle cx="461" cy="78" r="4.2" fill="#CC5539"/><text x="472" y="82" class="lang">HTML <tspan class="lpct">42.30%</tspan></text>
+    <circle cx="461" cy="101" r="4.2" fill="#C86524"/><text x="472" y="105" class="lang">Jupyter Notebook <tspan class="lpct">31.68%</tspan></text>
     <circle cx="461" cy="124" r="4.2" fill="#7763CC"/><text x="472" y="128" class="lang">C# <tspan class="lpct">6.20%</tspan></text>
-    <circle cx="461" cy="147" r="4.2" fill="#3F7FC4"/><text x="472" y="151" class="lang">TypeScript <tspan class="lpct">5.74%</tspan></text>
+    <circle cx="461" cy="147" r="4.2" fill="#3F7FC4"/><text x="472" y="151" class="lang">TypeScript <tspan class="lpct">5.73%</tspan></text>
     <circle cx="461" cy="170" r="4.2" fill="#AA762B"/><text x="472" y="174" class="lang">Java <tspan class="lpct">5.31%</tspan></text>
-    <circle cx="657" cy="78" r="4.2" fill="#9A78E3"/><text x="668" y="82" class="lang">Kotlin <tspan class="lpct">4.66%</tspan></text>
+    <circle cx="657" cy="78" r="4.2" fill="#9A78E3"/><text x="668" y="82" class="lang">Kotlin <tspan class="lpct">4.65%</tspan></text>
     <circle cx="657" cy="101" r="4.2" fill="#437AA8"/><text x="668" y="105" class="lang">Python <tspan class="lpct">1.18%</tspan></text>
-    <circle cx="657" cy="124" r="4.2" fill="#72499E"/><text x="668" y="128" class="lang">CSS <tspan class="lpct">0.86%</tspan></text>
+    <circle cx="657" cy="124" r="4.2" fill="#72499E"/><text x="668" y="128" class="lang">CSS <tspan class="lpct">0.91%</tspan></text>
     <circle cx="657" cy="147" r="4.2" fill="#C88922"/><text x="668" y="151" class="lang">TSQL <tspan class="lpct">0.74%</tspan></text>
-    <circle cx="657" cy="170" r="4.2" fill="#D4C65E"/><text x="668" y="174" class="lang">JavaScript <tspan class="lpct">0.43%</tspan></text>
+    <circle cx="657" cy="170" r="4.2" fill="#D4C65E"/><text x="668" y="174" class="lang">JavaScript <tspan class="lpct">0.47%</tspan></text>
   </g>
   <rect x="432" y="1.5" width="414.5" height="199" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
 
@@ -126,7 +126,7 @@
       <line x1="565" y1="28" x2="565" y2="140" stroke="#1B2330" stroke-width="1.4"/>
 
       <!-- Column 1: Contribuciones totales -->
-      <text x="142" y="72" text-anchor="middle" class="num">1.240</text>
+      <text x="142" y="72" text-anchor="middle" class="num">1.279</text>
       <text x="142" y="104" text-anchor="middle" class="slbl">Contribuciones totales</text>
       <text x="142" y="128" text-anchor="middle" class="dt">29 may 2021 – Presente</text>
 
@@ -134,9 +134,9 @@
       <circle cx="424" cy="64" r="34" fill="none" stroke="#4D88CC" stroke-width="4.8"/>
       <circle cx="424" cy="29" r="9" fill="#151C24"/>
       <path d="M424 19c1.5 3.2 4.8 5.1 4.8 8.7a4.8 4.8 0 0 1-9.6 0c0-2.2 1.2-4.1 2.4-5.4.1 1.4.9 2.3 1.9 2.6-.4-1.9.1-4.1.5-5.9z" fill="#DA9B40"/>
-      <text x="424" y="73" text-anchor="middle" class="num">2</text>
+      <text x="424" y="73" text-anchor="middle" class="num">3</text>
       <text x="424" y="121" text-anchor="middle" class="slbl-hi">Racha actual</text>
-      <text x="424" y="143" text-anchor="middle" class="dt">21 dic – 22 dic</text>
+      <text x="424" y="143" text-anchor="middle" class="dt">21 dic – 23 dic</text>
 
       <!-- Column 3: Racha más larga -->
       <text x="706" y="72" text-anchor="middle" class="num">20</text>
