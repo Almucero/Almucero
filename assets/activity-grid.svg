@@ -134,9 +134,9 @@
       <circle cx="424" cy="64" r="34" fill="none" stroke="#4D88CC" stroke-width="4.8"/>
       <circle cx="424" cy="29" r="9" fill="#151C24"/>
       <path d="M424 19c1.5 3.2 4.8 5.1 4.8 8.7a4.8 4.8 0 0 1-9.6 0c0-2.2 1.2-4.1 2.4-5.4.1 1.4.9 2.3 1.9 2.6-.4-1.9.1-4.1.5-5.9z" fill="#DA9B40"/>
-      <text x="424" y="73" text-anchor="middle" class="num">3</text>
+      <text x="424" y="73" text-anchor="middle" class="num">0</text>
       <text x="424" y="121" text-anchor="middle" class="slbl-hi">Racha actual</text>
-      <text x="424" y="143" text-anchor="middle" class="dt">21 dic – 23 dic</text>
+      <text x="424" y="143" text-anchor="middle" class="dt">Sin racha activa</text>
 
       <!-- Column 3: Racha más larga -->
       <text x="706" y="72" text-anchor="middle" class="num">20</text>
